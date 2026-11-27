@@ -79,7 +79,6 @@ switch(attack)
 				hsp=lengthdir_x(x - player_id.x, player_id.dst + 180) /12;
 				vsp=lengthdir_y(y - player_id.y, player_id.dst + 180) /12;
 			}
-			print_debug(disc_parried);
 			if ((has_hit && player_id.moveDisc == true) || hitbox_timer == 12 )
 			{
 				player_id.Fspecial_positionX = x;
@@ -231,7 +230,6 @@ switch(attack)
 			}
 			if ((hitbox_timer == 27 && times_hit = 0) || hitbox_timer >= 190)
 			{
-				print_debug(times_hit);
 				var return_direction = point_direction(x, y, player_id.x, player_id.y - player_id.char_height);
 				var return_distance = point_distance(x, y, player_id.x, player_id.y - player_id.char_height);
 				

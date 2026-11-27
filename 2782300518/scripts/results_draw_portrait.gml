@@ -132,6 +132,8 @@ if (winner == player)
     {
         //status messages always take precedence for winner
         victory_quote = data_array[winner].status_quote;
+        print_debug(data_array[winner].status_winner);
+        if (data_array[winner].status_winner != "") winner_name = data_array[winner].status_winner;
     }
     else
     {
@@ -159,6 +161,8 @@ if (winner == player)
         }
 
         victory_quote = data_array[best_player].quote;
+        print_debug(data_array[best_player].status_winner);
+        if (data_array[best_player].status_winner != "") winner_name = data_array[best_player].status_winner;
 
         if (string_length(victory_quote) < 1)
         {
@@ -166,3 +170,16 @@ if (winner == player)
         }
     }
 }
+
+//Function by Dakurai
+#define reroll_random()
+
+if "msg_unsafe_random" not in self msg_unsafe_random = current_second;
+var UINT_MAX = 0xFFFFFFFF;
+var rng = msg_unsafe_random;
+
+rng = (rng ^(rng << 13)) % UINT_MAX;
+rng = (rng ^(rng >> 17)) % UINT_MAX;
+rng = (rng ^(rng << 5 )) % UINT_MAX;
+
+msg_unsafe_random = rng;

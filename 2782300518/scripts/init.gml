@@ -391,6 +391,18 @@ initTennaPage(["Well, this is your opportunity,", "then!"], 12, "shake", false),
 initTennaPage(["After the break!"], 13, "bounce", false)
 	]
 
+fh_ralsei_codec = initCodec(1);
+fh_ralsei_codec.pages[0] = initCodecPage("ralsei_narrator", 0, "* CAROL TEA - 10 ATK 3 DEF^1#* A wildcat who can ride#  a motorcycle.");
+fh_ralsei_codec.pages[1] = initCodecPage("ralsei", 6, "* Carol huh?^1 I've heard#  that name somewhere#  before...");
+fh_ralsei_codec.pages[2] = initCodecPage("ralsei", 41, "* For some reason,^1 I get#  chills thinking about it.");
+fh_ralsei_codec.pages[3] = initCodecPage("ralsei", 2, "* I'm sure its nothing #  they look very friendly.");
+fh_ralsei_codec.pages[4] = initCodecPage("ralsei", 13, "* I hope they don't bite#  though,^1 I can't seem to#  find a bite attack...");
+fh_ralsei_codec.pages[5] = initCodecPage("ralsei", 12, "* Riding a motorcycle#  though? That reminds me#  of Lancer...");
+fh_ralsei_codec.pages[6] = initCodecPage("ralsei", 22, "* I hope that motorcycle#  doesn't explode like#  Lancer's...");
+fh_ralsei_codec.pages[7] = initCodecPage("ralsei", 28, "* Oh,^1 by the looks of it,^1#  it does!");
+fh_ralsei_codec.pages[8] = initCodecPage("ralsei", 29, "* Seems like there's more#  parallels with Lancer#  than I was expecting.");
+fh_ralsei_codec.pages[9] = initCodecPage("ralsei", 2, "* Well then, this should#  be a fun fight!");
+
 
 //Howzit Compatibility
 howzitisthebestshopowner123 = true //activates the compatibility
@@ -521,25 +533,8 @@ if has_rune("O")
 }
 
 teammate_is_lilac = false;
-with (oPlayer) if ("url" in self)
-{
-    switch (url)
-    {
-        case "2697174282"://Lilac
-    	case "1870616155":
-    	case "1897152603":
-		case "2822151579":
-    	case "2972048421":
-    		with (other) if (get_match_setting(SET_TEAMS))
-    		{
-    			if (get_player_team(player) == get_player_team(other.player) && voice == 1)
-    			{
-    	            teammate_is_lilac = true;
-    			}
-    		}
-    	break;
-    }
-}
+teammate_is_milla = false;
+
 user_event(7);
 #define initTennaPageExt(lines, image, io_x, io_y, f_speed, i_anim, i_sound, c_window, w_anim, r_dir)
 return {
@@ -567,3 +562,21 @@ return {
     window_anim: w_anim,
     reverse_dir: r_dir,
 }
+
+#define initCodec(default_boxstyle) //0 for undertale/light world, 1 for dark world
+
+	var codec_var = {
+		def_box: default_boxstyle,
+		pages: []
+	};
+
+	return codec_var
+
+#define initCodecPage(txt_speaker, txt_expression, txt_dialogue)
+	var new_page = {
+		speaker: txt_speaker,
+		expression: txt_expression,
+		dialogue: txt_dialogue
+	};
+
+	return new_page

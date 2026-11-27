@@ -38,6 +38,39 @@ was_attacking = (prev_state == PS_ATTACK_GROUND || prev_state == PS_ATTACK_AIR);
 is_dodging = (hurtboxID.dodging);
 var time = get_gameplay_time();
 
+if (time = 10)
+{
+	with (oPlayer) if ("url" in self)
+	{
+	    switch (url)
+	    {
+	        case "2697174282"://Lilac
+	    	case "1870616155":
+	    	case "1897152603":
+			case "2822151579":
+	    	case "2972048421":
+	    		with (other) if (get_match_setting(SET_TEAMS))
+	    		{
+	    			if (get_player_team(player) == get_player_team(other.player))
+	    			{
+	    	            teammate_is_lilac = true;
+	    			}
+	    		}
+	    	break;
+	    	case "3843647862": //Milla
+	    		with (other) if (get_match_setting(SET_TEAMS))
+	    		{
+	    			if (get_player_team(player) == get_player_team(other.player))
+	    			{
+	    	            teammate_is_milla = true;
+	    			}
+	    		}
+	    	break;
+	    }
+	}
+	print_debug(teammate_is_milla)
+}
+
 //renders effects in front of you
 //credit to supersonic for the help
 with (hit_fx_obj)
@@ -891,7 +924,7 @@ with (oPlayer) 	if (player != other.player && activated_kill_effect && last_play
 		}
 	}
 }
-//Unique quote if Lilac is KO'd as teammate or if Neera is KO'd
+//Unique quote if Lilac is KO'd as teammate
 with (oPlayer) if (player != other.player && other.teammate_is_lilac = true && get_player_team(player) == get_player_team (other.player))
 {
 	if ((state == PS_RESPAWN || state == PS_DEAD) && state_timer == 1) 
@@ -899,21 +932,32 @@ with (oPlayer) if (player != other.player && other.teammate_is_lilac = true && g
 		with (other) if (voice == 1)
 		{
 			stopVoice();
-			sound_stop(sound_get ("hold_on_lilac"));
-			sound_play(sound_get ("hold_on_lilac"));
+			sound_play(sound_get("hold_on_lilac"));
 		}
 	}
 }
+//Unique quote if Milla is KO'd as teammate
+with (oPlayer) if (player != other.player && other.teammate_is_milla = true && get_player_team(player) == get_player_team (other.player))
+{
+	if ((state == PS_RESPAWN || state == PS_DEAD) && state_timer == 1) 
+	{
+		with (other) if (voice == 1)
+		{
+			stopVoice();
+			sound_play(sound_get("carol_milla_thats_it"));
+		}
+	}
+}
+//if Neera is KO'd
 with (oPlayer) if (player != other.player && "scary_lady" in self && scary_lady == true && (state == PS_RESPAWN || state == PS_DEAD) && state_timer == 1)
 {
 	with (other) if (voice == 1)
 	{
 		stopVoice();
-		sound_stop(sound_get ("that_stupid_panda"));
-		sound_play(sound_get ("that_stupid_panda"));
+		sound_play(sound_get("that_stupid_panda"));
 	}
 }
-with (oPlayer) if ("scary_lady" in self && other.teammate_is_lilac == false && scary_lady == false && (state == PS_RESPAWN || state == PS_DEAD) && state_timer == 1)
+with (oPlayer) if ("scary_lady" in self && other.teammate_is_lilac == false && other.teammate_is_milla == false && scary_lady == false && (state == PS_RESPAWN || state == PS_DEAD) && state_timer == 1)
 {
 	with (other) if (voice == 1)
 	{
@@ -1224,6 +1268,7 @@ if(variable_instance_exists(id,"diag"))
 #define stopVoice
 
 sound_stop(sound_get("aw_yeah"));
+sound_stop(sound_get("carol_milla_thats_it"));
 sound_stop(sound_get("feel_my_power"));
 sound_stop(sound_get("hold_on_lilac"));
 sound_stop(sound_get("im_bored"));

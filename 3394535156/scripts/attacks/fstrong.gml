@@ -79,11 +79,11 @@ set_hitbox_value(AT_FSTRONG, 1, HG_HEIGHT, 80);
 set_hitbox_value(AT_FSTRONG, 1, HG_PRIORITY, 2);
 set_hitbox_value(AT_FSTRONG, 1, HG_DAMAGE, 4);
 set_hitbox_value(AT_FSTRONG, 1, HG_ANGLE, 110);
-set_hitbox_value(AT_FSTRONG, 1, HG_ANGLE_FLIPPER, 4);
+set_hitbox_value(AT_FSTRONG, 1, HG_ANGLE_FLIPPER, 9);
 set_hitbox_value(AT_FSTRONG, 1, HG_TECHABLE, 1);
 set_hitbox_value(AT_FSTRONG, 1, HG_FORCE_FLINCH, 1);
-set_hitbox_value(AT_FSTRONG, 1, HG_EXTRA_HITPAUSE, 2);
-set_hitbox_value(AT_FSTRONG, 1, HG_BASE_KNOCKBACK, 5);
+set_hitbox_value(AT_FSTRONG, 1, HG_EXTRA_HITPAUSE, 4);
+set_hitbox_value(AT_FSTRONG, 1, HG_BASE_KNOCKBACK, 4);
 set_hitbox_value(AT_FSTRONG, 1, HG_BASE_HITPAUSE, 5);
 set_hitbox_value(AT_FSTRONG, 1, HG_HIT_SFX, asset_get("sfx_blow_heavy1"));
 
@@ -100,10 +100,11 @@ set_hitbox_value(AT_FSTRONG, 2, HG_HEIGHT, 56);
 set_hitbox_value(AT_FSTRONG, 2, HG_PRIORITY, 1);
 set_hitbox_value(AT_FSTRONG, 2, HG_DAMAGE, 4);
 set_hitbox_value(AT_FSTRONG, 2, HG_ANGLE, 120);
-set_hitbox_value(AT_FSTRONG, 2, HG_EXTRA_HITPAUSE, 2);
+set_hitbox_value(AT_FSTRONG, 2, HG_EXTRA_HITPAUSE, 4);
+set_hitbox_value(AT_FSTRONG, 2, HG_ANGLE_FLIPPER, 9);
 set_hitbox_value(AT_FSTRONG, 2, HG_TECHABLE, 1);
 set_hitbox_value(AT_FSTRONG, 2, HG_FORCE_FLINCH, 1);
-set_hitbox_value(AT_FSTRONG, 2, HG_BASE_KNOCKBACK, 6);
+set_hitbox_value(AT_FSTRONG, 2, HG_BASE_KNOCKBACK, 4);
 set_hitbox_value(AT_FSTRONG, 2, HG_BASE_HITPAUSE, 5);
 set_hitbox_value(AT_FSTRONG, 2, HG_HIT_SFX, asset_get("sfx_blow_heavy1"));
 

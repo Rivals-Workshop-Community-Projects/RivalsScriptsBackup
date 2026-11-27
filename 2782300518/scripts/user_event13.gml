@@ -9,7 +9,7 @@ switch (my_hitboxID.attack)
 	case AT_NAIR:
 		if (pounce && motorbike == false)
 		{
-			take_damage(hit_player, player, 1);
+			take_damage(hit_player, player, 2);
 			hit_player_obj.orig_knock += 1;	
 			pounce = false;
 		}
@@ -29,6 +29,7 @@ switch (my_hitboxID.attack)
 	case AT_DAIR:
 		sound_play(sound_get("spring"));
 		can_fast_fall = true;
+		old_vsp = -6
 		window = 3;
 		window_timer = 0;
 	break;
@@ -150,6 +151,7 @@ if (fuel > 0 && hit_player_obj.player == player && my_hitboxID.attack == AT_FSPE
 #define stopVoice
 
 sound_stop(sound_get("aw_yeah"));
+sound_stop(sound_get("carol_milla_thats_it"));
 sound_stop(sound_get("feel_my_power"));
 sound_stop(sound_get("hold_on_lilac"));
 sound_stop(sound_get("im_bored"));

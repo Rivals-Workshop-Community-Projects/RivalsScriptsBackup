@@ -145,8 +145,6 @@ if (motorbike == false)
 				break;
 				case 3:
 					can_jump = has_hit && window_timer >=4;
-					can_special = has_hit && window_timer >=4;
-					can_strong = has_hit && window_timer >=4;
 					ClawCombo();
 					if (right_down-left_down == - spr_dir && down_down-up_down == 0)
 					{
@@ -176,8 +174,6 @@ if (motorbike == false)
 				break;
 				case 6:
 					can_jump = has_hit && window_timer >=4;
-					can_special = has_hit && window_timer >=4;
-					can_strong = has_hit && window_timer >=4;
 					ClawCombo();
 					if (!can_attack && window_timer >= 4 && attack_pressed && !(right_down-left_down == - spr_dir && down_down-up_down == 0 && !has_hit && !has_hit_player))
 					{
@@ -253,9 +249,10 @@ if (motorbike == false)
 		case AT_DAIR:
 			//Allow for move cancelling through, jump, special or shield
 			can_shield = window == 2 && window_timer > 16;
-			can_special = window > 1 && has_hit;
-			can_attack = window > 1 && has_hit && !down_pressed && !down_down;
-			can_jump = window > 1 && has_hit;
+			//can_special = window > 3 && has_hit;
+			can_attack = window > 3 && has_hit && !down_pressed && !down_down;
+			can_jump = window > 3 && has_hit;
+			can_fast_fall = window != 3;
 			
 			/*if (window == 1)
 			{
@@ -287,6 +284,7 @@ if (motorbike == false)
 				if (window == 2 && has_hit)
 				{
 					//If bounce off anything, move to window 3
+					old_vsp = -6
 					window =3;
 					window_timer= 0;
 				}
@@ -309,7 +307,7 @@ if (motorbike == false)
 			if (((can_shield && (shield_pressed || shield_down)) 
 			|| (can_jump && (jump_pressed || (tap_jump_pressed && can_tap_jump()))) 
 			|| (can_attack && attack_pressed) || (can_special && special_pressed)) 
-			&& (window < 5 || (window == 5 && window_timer < 6)))
+			&& (window < 5 || (window == 5 && window_timer < 6)) && !hitpause)
 			{
 				//sound_play(asset_get("sfx_bubblepop"));
 				//sound_play(asset_get("sfx_bubblepop"));
@@ -379,7 +377,7 @@ if (motorbike == false)
 		break;
 		//Wild Claw (Voice clip for Nair)
 		case AT_NAIR:
-			can_jump = has_hit && window = 3 && window_timer >=3 && window_timer <=8;
+			can_jump = has_hit && window = 3 && window_timer >=5 && window_timer <=8;
 			if (voice == 1 && window == 1 && window_timer == 5)
 			{
 				var random_play = random_func_2(79, 4, 1);
@@ -1706,6 +1704,7 @@ switch (attack)
 #define stopVoice
 
 sound_stop(sound_get("aw_yeah"));
+sound_stop(sound_get("carol_milla_thats_it"));
 sound_stop(sound_get("feel_my_power"));
 sound_stop(sound_get("hold_on_lilac"));
 sound_stop(sound_get("im_bored"));

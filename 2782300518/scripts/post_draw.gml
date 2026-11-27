@@ -148,6 +148,40 @@ if (object_index == asset_get("oTestPlayer"))
         //
         //put text here.
 
+        patch_note_title[i] = "2.30"
+        patch_note_text[i++] =  
+
+"Quick patch just to remove Milla's beta url that was used for testing the win quotes and teammate stuff"
+
+        patch_note_title[i] = "2.29"
+        patch_note_text[i++] =  
+
+"USpecial startup 7 -> 10
+
+Empowered NAir damage 7->8
+
+Tightened cancel window for NAir from frame 12 onwards on hit to frame 14 onwards on hit
+
+Bubble pop sound effect and visual effect no longer stacks from hitpause when cancelling the move.
+
+DAir on hit has old_vsp altered to ensure bouncing off the opponent.
+
+Cannot fast fall during the window between changing to vertical speed from bouncing off opponent.
+
+DAir cancel windows altered to only apply when bouncing upwards.
+
+In normal state, Carol can no longer cancel her normals into Specials and Strongs on hit.
+
+Added Ralsei Check compatibility
+
+New respawn platform added.
+
+If Carol wins alongside Lilac and Milla in the same team, it will now say ''Team Lilac Win'' on the win screen.
+
+Added quote for if Milla dies as a teammate
+
+Added win quote for Milla and a quote for winning with Milla as a teammate"
+
         patch_note_title[i] = "2.28"
         patch_note_text[i++] =  
 

@@ -7,7 +7,7 @@ if (!handled_victory_quote)
     { 
         transfer_array[p] = 
         {
-            order: 99999, team: get_player_team(p), priority: 0, quote: "", status_quote: ""  
+            order: 99999, team: get_player_team(p), priority: 0, quote: "", status_quote: "", status_winner: ""  
         }
     }
 
@@ -51,7 +51,19 @@ if (!handled_victory_quote)
 					case "1897152603":
 					case "2822151579":
 					case "2972048421":
-						data.status_quote = "Team Lilac wins again (we still need to come up with a better name for this)"					
+						data.status_quote = "Team Lilac wins again (we still need to come up with a better name for this)"
+						if(other.teammate_is_lilac = true && other.teammate_is_milla = true)
+						{
+							data.status_winner = "Team Lilac WIN"
+						}
+					break;
+					case "3843647862": //Milla
+						data.status_quote = "We fight GREAT together. Just... maybe don't crush my hopes on a solid gold motorbike..."
+	                    with (other) print_debug("FP Teammates " + string(teammate_is_milla))
+						if(other.teammate_is_lilac = true && other.teammate_is_milla = true)
+						{
+							data.status_winner = "Team Lilac WIN"
+						}
 					break;
                     case "2990822828": //Neera
 			        case "3261880619":
@@ -162,6 +174,9 @@ if (!handled_victory_quote)
 		case "2822151579":
 		case "2972048421":
             quote = "You like my bike's new engine? It's as fast as you now buddy! I'm up for another round whenever";
+		break;
+		case "3843647862": //Milla
+            quote = "I hope you understand I only did this because you woke me up early from my sleep...";
 		break;
         case "2990822828": //Neera
         case "3261880619":

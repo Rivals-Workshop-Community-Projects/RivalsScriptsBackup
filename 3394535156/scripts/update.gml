@@ -1,3 +1,11 @@
+//with oPlayer {
+//	if self != other {
+//		set_state(PS_PARRY)
+//		window = 0
+//		window_timer = 2
+//	}
+//}
+
 // update.gml
 #macro BOMB_DIRECTION_NONE -1
 #macro BOMB_DIRECTION_UP 1

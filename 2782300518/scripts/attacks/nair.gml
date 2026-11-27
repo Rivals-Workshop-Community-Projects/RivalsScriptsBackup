@@ -10,7 +10,7 @@ av(atk, AG_HAS_LANDING_LAG, 1);
 av(atk, AG_LANDING_LAG, 4);
 av(atk, AG_HURTBOX_SPRITE, sprite_get("nair_hurt"));
 av(atk, AG_MUNO_ATTACK_NAME, "NAir (Wild Claw)");
-av(atk, AG_MUNO_ATTACK_MISC, "Can be jump cancelled on hit between frames 12 and 17");
+av(atk, AG_MUNO_ATTACK_MISC, "Can be jump cancelled on hit between frames 14 and 17");
 
 win(atk, 1, AG_WINDOW_LENGTH, 6);
 win(atk, 1, AG_WINDOW_ANIM_FRAMES, 1);
@@ -45,4 +45,4 @@ hv(atk, 1, HG_BASE_HITPAUSE, 6);
 hv(atk, 1, HG_HITPAUSE_SCALING, .25);
 hv(atk, 1, HG_VISUAL_EFFECT, hit_medium);
 hv(atk, 1, HG_HIT_SFX, sound_get("hit"));
-hv(atk, 1, HG_MUNO_HITBOX_MISC_ADD, "Does 7 damage instead of 6 if cancelled into from USpecial");
+hv(atk, 1, HG_MUNO_HITBOX_MISC_ADD, "Does 8 damage instead of 6 if cancelled into from USpecial");

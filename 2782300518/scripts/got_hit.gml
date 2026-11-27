@@ -69,6 +69,7 @@ if (voice == 1 && enemy_hitboxID.effect != 9)
 #define stopVoice
 
 sound_stop(sound_get("aw_yeah"));
+sound_stop(sound_get("carol_milla_thats_it"));
 sound_stop(sound_get("feel_my_power"));
 sound_stop(sound_get("hold_on_lilac"));
 sound_stop(sound_get("im_bored"));

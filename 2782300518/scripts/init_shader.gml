@@ -60,7 +60,7 @@ if (object_index == asset_get("draw_result_screen"))
     {
         if (voice >= 1)
         {
-            if (random_func_2(134, 2, 1) == 1)
+            if (current_second % 2 == 1)
             {
                 sound_stop(sound_get("victory_quote"));
                 sound_play(sound_get("victory_quote")); 

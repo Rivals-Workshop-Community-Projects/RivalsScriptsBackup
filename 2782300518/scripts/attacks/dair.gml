@@ -10,7 +10,7 @@ av(atk, AG_LANDING_LAG, 7);
 av(atk, AG_NUM_WINDOWS, 5);
 av(atk, AG_HURTBOX_SPRITE, sprite_get("dair_hurt"));
 av(atk, AG_MUNO_ATTACK_NAME, "DAir (Bubble Bounce)");
-av(atk, AG_MUNO_ATTACK_MISC, "Shield cancellable on decent from Frame 29 onwards. Special cancellable on hit. Jump cancellable on hit. Cancellabe into any other aerial except DAir on hit.");
+av(atk, AG_MUNO_ATTACK_MISC, "Shield cancellable on decent from Frame 29 onwards. Special cancellable on 6 frames after hit. Jump cancellable on 6 frames after hit . Cancellabe into any other aerial except DAir on 6 frames after hit.");
 
 win(atk, 1, AG_WINDOW_LENGTH, 13);
 win(atk, 1, AG_WINDOW_ANIM_FRAMES, 3);

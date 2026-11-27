@@ -7,7 +7,7 @@ set_attack_value(AT_EXTRA_1, AG_HURTBOX_SPRITE, hurtbox_spr);
 set_attack_value(AT_EXTRA_1, AG_MUNO_ATTACK_NAME, "Bomb Burst");
 set_attack_value(AT_EXTRA_1, AG_MUNO_ATTACK_MISC_ADD, "Activated by holding Special after either NSpecial or FSpecial. Upon release, Plague Knight bursts upwards (or horizontally as well if a direction is held) while releasing lingering explosions at the release point.
 
-Plague Knight can cancel any action into Bomb Burst except hitstun and Strong attacks.");
+Plague Knight can cancel any action into Bomb Burst except hitstun, Strong attacks, and defensive actions (roll, parrying, and airdodging).");
 
 
 // "startup"

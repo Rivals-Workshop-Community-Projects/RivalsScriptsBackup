@@ -15,8 +15,11 @@ if (attack == AT_NSPECIAL and hbox_num == 1) {
         grav : 0
     }
     
+    last_player_hit = -1
     hitbox_groups = array_create(4,0);
     hit_lockout = 0;
+    hitbox_hit_lockout = 0;
+    hitbox_hit_lockout_max = 40;
     article_should_lockout = false;
     kb_adj = 11;
     var i1 = 0;
@@ -35,6 +38,8 @@ if (attack == AT_NSPECIAL and hbox_num == 1) {
     depth -= 4
     
     polite_threshold = 14;
+    warning_sprite = sprite_get("bomb_warning_circle")
+    cluster_buildup = sound_get("sfx_plague_cluster_buildup")
 }
 
 if attack == AT_NSPECIAL and hbox_num == 6 {

@@ -14,11 +14,11 @@ with pHitBox {
         if powder == 2 { //cluster
             gpu_set_blendmode(bm_add)
             var alpha = (hitbox_timer - threshold) / (length-threshold)
-            var num = sprite_get_number(sprite_get("bomb_warning_circle"))
+            var num = sprite_get_number(warning_sprite)
             for (var p = 0; p < num; p++) {
                 var alpha_mult = (1-((p+1) / (num+1))) * 0.4 * alpha
                 var spin_direction = p mod 2 == 0 ? -1 : 1
-                draw_sprite_ext(sprite_get("bomb_warning_circle"), p, x, y, 2, 2, spin_direction * (get_gameplay_time()), c_white, alpha_mult);
+                draw_sprite_ext(warning_sprite, p, x, y, 2, 2, spin_direction * (get_gameplay_time()), c_white, alpha_mult);
             }
             gpu_set_blendmode(bm_normal)
         }

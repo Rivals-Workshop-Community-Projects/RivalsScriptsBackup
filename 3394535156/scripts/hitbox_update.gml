@@ -4,6 +4,14 @@
 #macro POWDER_CLUSTER 2
 #macro POWDER_SPARKLER 3
 
+if attack == AT_NSPECIAL and hbox_num == 1 {
+	hitbox_hit_lockout = max(hitbox_hit_lockout - 1, 0)
+
+	if hitbox_hit_lockout == 0 and last_player_hit != get_player_hud_color(player_id.player) and last_player_hit != -1 {
+		last_player_hit = c_white
+	}
+}
+
 if attack == AT_NSPECIAL and hbox_num == 6 {
 	if hitbox_timer mod 4 == 0 {
 		spawn_hit_fx(x,y,player_id.cascade_trail_vfx)
@@ -69,13 +77,30 @@ if attack == AT_NSPECIAL and hbox_num == 6 {
 }
 
 if (attack == AT_NSPECIAL and hbox_num == 1){
-	
+	var death_ember = false
 	hit_detection();
 	//bounce
-	 if (!free)
+
+	var block = instance_place(x,y+vsp+1,asset_get("par_block"))
+	var platform = instance_place(x,y+vsp+1,asset_get("par_jumpthrough"))
+	 if (block or platform)
 	 {
-	 	y-=2;
-	 	vsp *= 0.8;
+		var good = false
+		if block {
+			if get_instance_y(block) > y {
+				good = true
+			}
+		} else if platform {
+			if get_instance_y(platform) > y {
+				good = true
+			}			
+		}
+
+		if good {
+			y-=2;
+			vsp *= 0.8;
+			death_ember = true
+		}
 	 }
 	 
 	 if cache.hitpause != -1 {
@@ -116,7 +141,7 @@ if (attack == AT_NSPECIAL and hbox_num == 1){
 				sound_play(player_id.cascadeExplodeSFX, false, noone, 0.35, 1.65);
 			}
 			
-			if hitbox_timer >= length {
+			if hitbox_timer >= length or death_ember {
 				
 			 	sound_play(player_id.cascadeEmberSFX, false, noone, 1, 1)
 				var hb = create_hitbox(attack, 6, x, y)
@@ -124,7 +149,11 @@ if (attack == AT_NSPECIAL and hbox_num == 1){
 				hb.can_hit_self = was_parried or can_hit_self
 				hb.can_hit = can_hit
 				hb.hsp = hsp;
-				hb.vsp = min(-1, vsp)
+				if death_ember {
+					hb.vsp = -8
+				} else {
+					hb.vsp = min(-1, vsp)
+				} 
 				hb.spr_dir = spr_dir
 				
 				var d = 0;
@@ -161,7 +190,7 @@ if (attack == AT_NSPECIAL and hbox_num == 1){
 	 		if hitbox_timer >= length {
 			 	destroyed = true;
 			 	spawn_hit_fx(x,y,hit_effect)
-			 	sound_play(sound_get("sfx_plague_cluster_buildup"), false, noone, 0.9, 1.2)
+			 	sound_play(cluster_buildup, false, noone, 0.9, 1.2)
 			 	with player_id {
 					bomb_cluster_info.x = other.x;
 					bomb_cluster_info.y = other.y;
@@ -196,7 +225,7 @@ if (attack == AT_NSPECIAL and hbox_num == 1){
 	 			var i = 1;
 	 			var offset = random_func(9, 360, false)
 	 			hitbox_ref_follow = create_hitbox(AT_NSPECIAL, 3, x, y);
-	 			if hitbox_timer < polite_threshold {
+	 			if hitbox_timer > length - polite_threshold {
 	 				hitbox_ref_follow.effect = 0;
 	 				hitbox_ref_follow.image_xscale *= 1.25;
 	 				hitbox_ref_follow.image_yscale *= 1.25;
@@ -275,27 +304,40 @@ hitstun_full = hitstun;
             
 //Default Knockback Calculation
 
-if hbox.force_flinch
-{
-	orig_knock = 0.3; //comment out this line for grounded articles.
-}
-else 
-{
-	var new_kb_adj = kb_adj;
-	if (ds_map_exists(player_id.bomb_kb_adj, hbox.attack)) {
-		new_kb_adj = player_id.bomb_kb_adj[? hbox.attack][hbox.hbox_num-1];
-	}
-	
-	orig_knock = get_kb_formula(0, new_kb_adj, 1, hbox.damage, hbox.kb_value, hbox.kb_scale);
+var new_kb_adj = kb_adj;
+if (ds_map_exists(player_id.bomb_kb_adj, hbox.attack)) {
+	new_kb_adj = player_id.bomb_kb_adj[? hbox.attack][hbox.hbox_num-1];
 }
 
-if hbox.attack == AT_FAIR && hbox.hbox_num == 2 && hbox.player_id.url == player_id.url {
-	var angle = 10;
-	kb_dir = hbox.player_id.spr_dir == -1 ? 180 - angle : angle;
+orig_knock = get_kb_formula(0, new_kb_adj, 1, hbox.damage, hbox.kb_value, hbox.kb_scale);
+
+
+kb_dir = get_hitbox_angle(hbox)
+if hbox.player_id.url == player_id.url {
+	switch hbox.attack {
+		case AT_FAIR:
+		if hbox.hbox_num == 2 {
+			var angle = 10;
+			kb_dir = hbox.player_id.spr_dir == -1 ? 180 - angle : angle;
+		}
+		break;
+		case AT_JAB:
+		if hbox.hbox_num == 1 {
+			var angle = 40;
+			kb_dir = hbox.player_id.spr_dir == -1 ? 180 - angle : angle;
+			orig_knock = get_kb_formula(0, new_kb_adj, 1, hbox.damage, 6, 0.2);
+		}
+		break;
+	}
+
 }
-else {
-	kb_dir = get_hitbox_angle(hbox)
+
+if hbox.player_id == player_id {
+	if hitbox_hit_lockout != 0 return;
+} else {
+	hitbox_hit_lockout = hitbox_hit_lockout_max
 }
+last_player_hit = get_player_hud_color( hbox.player )
 
 cache.hsp = lengthdir_x(orig_knock, kb_dir);
 cache.vsp = lengthdir_y(orig_knock, kb_dir);

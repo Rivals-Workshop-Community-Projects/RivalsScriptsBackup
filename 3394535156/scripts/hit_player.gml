@@ -68,7 +68,7 @@ switch (my_hitboxID.attack) {
 					bomb_cluster_info.can_hit_self = should_hit_self;
 					bomb_cluster_info.can_hit = can_hit
 					with my_hitboxID {
-						sound_play(sound_get("sfx_plague_cluster_buildup"), false, noone, 0.9, 1.2)
+						sound_play(cluster_buildup, false, noone, 0.9, 1.2)
 					}
 				break;
 			}

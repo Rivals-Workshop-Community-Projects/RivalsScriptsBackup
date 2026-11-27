@@ -9,17 +9,17 @@ av(atk, AG_SPRITE, sprite_get("uspecial"));
 av(atk, AG_NUM_WINDOWS, 3);
 av(atk, AG_HURTBOX_SPRITE, sprite_get("uspecial_hurt"));
 av(atk, AG_MUNO_ATTACK_NAME, "USpecial (Pounce)");
-av(atk, AG_MUNO_ATTACK_MISC, "Can attack, shield and strong cancel on hit after 15 frames, special cancel on hit after 15 frames except into another pounce, shield and strong cancel on hit or after 24 active frames. Cancelling into NAir will increase the potency of NAir. Pouncing on a parked bike will cause it to spin into the air.");
+av(atk, AG_MUNO_ATTACK_MISC, "Can attack, shield and strong cancel on hit after 18 frames, special cancel on hit after 18 frames except into another pounce, shield and strong cancel on hit or after 24 active frames. Cancelling into NAir will increase the potency of NAir. Pouncing on a parked bike will cause it to spin into the air.");
 
 win(atk, 1, AG_WINDOW_TYPE, 2);
-win(atk, 1, AG_WINDOW_LENGTH, 7);
+win(atk, 1, AG_WINDOW_LENGTH, 10);
 win(atk, 1, AG_WINDOW_ANIM_FRAMES, 3);
 win(atk, 1, AG_WINDOW_HSPEED_TYPE, 1);
 //win(atk, 1, AG_WINDOW_VSPEED_TYPE, 1);
 //win(atk, 1, AG_WINDOW_VSPEED, -1);
 win(atk, 1, AG_WINDOW_HAS_SFX, 1);
 win(atk, 1, AG_WINDOW_SFX, sound_get("pounce"));
-win(atk, 1, AG_WINDOW_SFX_FRAME, 5);
+win(atk, 1, AG_WINDOW_SFX_FRAME, 8);
 
 win(atk, 2, AG_WINDOW_TYPE, 2);
 win(atk, 2, AG_WINDOW_LENGTH, 25);

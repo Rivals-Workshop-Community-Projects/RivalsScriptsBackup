@@ -22,7 +22,7 @@ with pHitBox {
 	if player_id != other or attack != AT_NSPECIAL or "powder" not in self continue;
 	
 	if powder != 3 continue;
-	if hitbox_timer < polite_threshold {
+	if hitbox_timer > length - polite_threshold {
 		draw_sprite_ext(sprite_get("bolt_strong"),hitbox_timer / 3, x, y, 1,1,0,c_white,1)
 	}
 	draw_sprite(sprite_get("bolt"),hitbox_timer / 4, x, y)
@@ -30,26 +30,30 @@ with pHitBox {
 shader_end()
 
 gpu_push_state()
-gpu_set_blendmode(bm_add)
-gpu_set_fog(1, /*#*/$FFFCC7, 0, 1)
-drawAfterimages()
 
 var num = instance_number(pHitBox);
 for (var i = 0; i < num; i++) {
 	var bomb = instance_find(pHitBox, i);
-	if bomb.player_id != self or !bomb.can_hit_self continue;
+	if bomb.player_id != self continue;
+	if "last_player_hit" not in bomb or bomb.last_player_hit == -1 continue;
 
 	var j=0;
 	
+	gpu_set_fog(1, bomb.last_player_hit, 0, 1)
+	var parried = bomb.was_parried ? -1: 1
 	repeat 4 {
 	    var len_x, len_y;
 	    len_x = lengthdir_x(2,j);
 	    len_y = lengthdir_y(2,j);
-	    draw_sprite_ext(bomb.sprite_index, bomb.image_index, bomb.x+len_x, bomb.y+len_y, bomb.spr_dir, 1, bomb.proj_angle, c_white, 1)
+	    draw_sprite_ext(bomb.sprite_index, bomb.image_index, bomb.x+len_x, bomb.y+len_y, bomb.spr_dir*parried, 1, bomb.proj_angle, c_white, 1)
 	
 	    j+=90
 	}
 }
+
+gpu_set_fog(1, /*#*/$FFFCC7, 0, 1)
+gpu_set_blendmode(bm_add)
+drawAfterimages()
 gpu_pop_state()
 
 #define drawAfterimages()

@@ -346,6 +346,7 @@ nspecial_charged_stats = {
 ftilt_times = 0;
 
 bomb_kb_adj = ds_map_create();
+bomb_kb_adj[? AT_JAB] = [8, 12];
 bomb_kb_adj[? AT_FAIR] = [13, 23];
 
 is_gold_jump_right = false;
