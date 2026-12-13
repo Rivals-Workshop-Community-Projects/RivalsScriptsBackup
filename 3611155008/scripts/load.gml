@@ -153,3 +153,4 @@ sprite_change_offset("yi_portrait", 0, 110);
 sprite_change_offset("kuafu_portrait", 0, 110);
 sprite_change_offset("shuanshuan_portrait", 0, 110);
 sprite_change_offset("ruyi_portrait", 0, 110);
+sprite_change_offset("heng_portrait", 0, 110);

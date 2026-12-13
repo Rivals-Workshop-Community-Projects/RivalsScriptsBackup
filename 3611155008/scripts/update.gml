@@ -7,7 +7,7 @@ if codec_buffer codec_buffer--;
 if !free taichi_cooldown = 0;
 if !on_controller && joy_dir%45 on_controller = 1;
 if fs_hide_ball fs_hide_ball--;
-codec_avail = 0;
+codec_avail = -1;
 with oPlayer if self != other && yi_codec_available other.codec_avail = 1;
 
 //custom parry logicc
@@ -144,7 +144,7 @@ with (asset_get("new_dust_fx_obj")) if dust_fx = 2 && player == other.player && 
 
 //intro
 if get_gameplay_time() <= 4 set_attack(2);
-if prev_state = PS_RESPAWN && respawn_anim < 149 hsp = 0;
+if !is_playing_rogue && prev_state = PS_RESPAWN && respawn_anim < 149 hsp = 0;
 
 //last stand
 if has_rune("G") && get_player_damage(player) >= last_stand_dmg && (point_distance(0, 0, hsp, vsp) != 0 || state == PS_ATTACK_GROUND || state == PS_ATTACK_AIR) do_afterimage(0, 0, 6);

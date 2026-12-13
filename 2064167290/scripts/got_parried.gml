@@ -13,7 +13,7 @@ switch(my_hitboxID.attack){
 			PV -= uspecial_damage;
 		}
 	}
-	parry_lag = 70;
+//	parry_lag = 70;
 	break
 
 	case AT_FSPECIAL:
@@ -21,7 +21,7 @@ switch(my_hitboxID.attack){
 	break
 
 	case AT_DSPECIAL_2:
-	parry_lag=60
+	parry_lag=70
 	if(free){
 	set_state(PS_PRATFALL)}
 	else{
@@ -38,6 +38,6 @@ switch(my_hitboxID.attack){
 
 	case AT_NSPECIAL:
 	my_hitboxID.hitbox_timer = 0
-	my_hitboxID.hsp *= 1.5;
+	my_hitboxID.hsp *= 2;
 	break
 }

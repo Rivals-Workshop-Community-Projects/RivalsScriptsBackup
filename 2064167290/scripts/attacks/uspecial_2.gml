@@ -51,7 +51,7 @@ set_window_value(AT_USPECIAL_2, 4, AG_WINDOW_ANIM_FRAME_START, 13);
 set_window_value(AT_USPECIAL_2, 4, AG_WINDOW_HAS_CUSTOM_FRICTION, 1);
 set_window_value(AT_USPECIAL_2, 4, AG_WINDOW_HAS_CUSTOM_FRICTION, 1);
 set_window_value(AT_USPECIAL_2, 4, AG_WINDOW_CUSTOM_AIR_FRICTION, 0.15);
-//set_window_value(AT_USPECIAL_2, 4, AG_WINDOW_TYPE, 7);
+set_window_value(AT_USPECIAL_2, 4, AG_WINDOW_TYPE, 7);
 
 
 set_num_hitboxes(AT_USPECIAL_2, 3);

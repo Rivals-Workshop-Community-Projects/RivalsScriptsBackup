@@ -1,5 +1,5 @@
 if "can_air_parry" not in self exit;
-if (prev_state = PS_RESPAWN || state == PS_RESPAWN) && respawn_anim < 149{
+if !is_playing_rogue && (prev_state = PS_RESPAWN || state == PS_RESPAWN) && respawn_anim < 149{
 	do_a_fast_fall = 0;
 	clear_button_buffer(PC_TAUNT_PRESSED);
 }

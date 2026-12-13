@@ -27,7 +27,7 @@ hittable_hitpause_mult = 0;
 image_xscale = 2;
 image_yscale = 2;
 mask_index = sprite_get("nymph_hurt");
-sprite_index = asset_get("empty");
+sprite_index = asset_get("empty_sprite");
 
 sound_play(sound_get("CharSFX_Butterfly_Blink_v" + string(random_func(134, 3, 1) + 1)));
 sound_play(sound_get("CharSFX_Butterfly_Enter_v" + string(random_func(72, 3, 1) + 1)));

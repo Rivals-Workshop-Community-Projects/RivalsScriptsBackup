@@ -20,7 +20,7 @@
 
 // Physical size
 char_height             = 74;       //                  the height of the overhead hud - the arrow with your name and %
-knockback_adj           = 1.1;		// 0.9  -  1.2
+knockback_adj           = 1.2;		// 0.9  -  1.2
 
 // Ground movement
 walk_speed              = 2;		// 3    -  4.5
@@ -215,3 +215,7 @@ last_stand_dmg = 99;
 
 //compats
 user_event(2);
+
+//rogue check
+is_playing_rogue = 0;
+if instance_number(obj_stage_main) > 0 is_playing_rogue = ("rivals_rogue" in obj_stage_main && obj_stage_main.rivals_rogue == true);

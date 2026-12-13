@@ -15,7 +15,7 @@ set_window_value(AT_USPECIAL_GROUND, 1, AG_WINDOW_VSPEED_TYPE, 1);
 set_window_value(AT_USPECIAL_GROUND, 1, AG_WINDOW_VSPEED, 0);
 set_window_value(AT_USPECIAL_GROUND, 1, AG_WINDOW_HAS_SFX, 1);
 set_window_value(AT_USPECIAL_GROUND, 1, AG_WINDOW_SFX, sound_get("uspecial2"));
-set_window_value(AT_USPECIAL_GROUND, 1, AG_WINDOW_SFX_FRAME, 3);
+set_window_value(AT_USPECIAL_GROUND, 1, AG_WINDOW_SFX_FRAME, 6);
 
 set_window_value(AT_USPECIAL_GROUND, 2, AG_WINDOW_LENGTH, 4);
 set_window_value(AT_USPECIAL_GROUND, 2, AG_WINDOW_ANIM_FRAMES, 1);

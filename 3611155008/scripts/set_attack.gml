@@ -46,7 +46,7 @@ if !move_cooldown[attack] switch attack{
 	break;
 	
 	case AT_TAUNT:
-	if codec_avail && (up_down || up_pressed){
+	if codec_avail != 0 && (up_down || up_pressed){
 		if codec_buffer{
 			old_idx = image_index;
 			codec_avail = 0;
@@ -58,12 +58,15 @@ if !move_cooldown[attack] switch attack{
 			attack = AT_EXTRA_3;
 			special_url = null;
 			codec_speakername = "";
+			var found = 0;
 			with oPlayer if self != other && "yi_codec_available" in self && yi_codec_available{
+				found = 1;
 				yi_codec_available = 0;
 				if "is_Yi_ninesols" in self other.yi_codec_available = 0;
 				if "yi_codec_data" in self && array_length(yi_codec_data) other.codec_play = array_clone(yi_codec_data);
 				else other.special_url = url;
 			}
+			if !found codec_play = array_clone(heng_codec);
 			var g = 0;
 			if special_url == null repeat array_length(codec_play){//integrity check
 				var ch = codec_play[g].char;

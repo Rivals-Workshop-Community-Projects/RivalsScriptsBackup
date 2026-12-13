@@ -1,7 +1,7 @@
-if (state == PS_RESPAWN || respawn_taunt > 0) hud_offset = 70;
+if (state == PS_RESPAWN || respawn_taunt > 0) && !is_playing_rogue hud_offset = 70;
 if platpos[2] > 0{
 	draw_sprite_ext(sprite_get("platmain"), get_gameplay_time()/6, platpos[0], platpos[1], 2*spr_dir, 2, 0, c_white, platpos[2]);
-	if respawn_anim > 149 || (state != PS_RESPAWN && !respawn_taunt) draw_sprite_ext(sprite_get("platyingyang"), get_gameplay_time()/6, platpos[0], platpos[1]-114, 2*spr_dir, 2, 0, c_white, platpos[2]*clamp((respawn_anim-149)/30, 0,1));
+	if (respawn_anim > 149 || (state != PS_RESPAWN && !respawn_taunt)) || is_playing_rogue draw_sprite_ext(sprite_get("platyingyang"), get_gameplay_time()/6, platpos[0], platpos[1]-114, 2*spr_dir, 2, 0, c_white, platpos[2]*(is_playing_rogue? 1: clamp((respawn_anim-149)/30, 0,1)));
 }
 
 if state == PS_ATTACK_GROUND || state == PS_ATTACK_AIR switch attack{

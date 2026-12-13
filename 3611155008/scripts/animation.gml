@@ -1,6 +1,8 @@
 if respawn_anim >= 149 && state != PS_RESPAWN respawn_anim++;
 switch (state){
     case PS_RESPAWN:
+    platpos = [x, y, (is_playing_rogue? 1: min(respawn_anim/20, 1))];
+    if is_playing_rogue break;
     respawn_anim++;
     if state_timer >= 10 visible = 1;
     if visible && respawn_anim < 149{
@@ -10,7 +12,6 @@ switch (state){
         draw_y = (respawn_anim < 113? -74: -74*clamp(ease_quadIn(1, 0, respawn_anim-113, 18), 0, 1));
     }
     if !visible respawn_anim = 0;
-    platpos = [x, y, min(respawn_anim/20, 1)];
     break;
     
     case PS_AIR_DODGE:

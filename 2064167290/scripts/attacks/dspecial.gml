@@ -45,6 +45,7 @@ set_hitbox_value(AT_DSPECIAL, 1, HG_PROJECTILE_SPRITE, sprite_get("nothing"));
 set_hitbox_value(AT_DSPECIAL, 1, HG_PROJECTILE_MASK, -1);
 set_hitbox_value(AT_DSPECIAL, 1, HG_HIT_LOCKOUT, 4);
 set_hitbox_value(AT_DSPECIAL, 1, HG_PROJECTILE_DESTROY_EFFECT, effect_nothing);
+set_hitbox_value(AT_DSPECIAL, 1, HG_EXTENDED_PARRY_STUN, 1);
 set_hitbox_value(AT_DSPECIAL, 1, HG_PROJECTILE_PARRY_STUN, true);
 
 
@@ -74,6 +75,7 @@ set_hitbox_value(AT_DSPECIAL, 2, HG_PROJECTILE_SPRITE, sprite_get("nothing"));
 set_hitbox_value(AT_DSPECIAL, 2, HG_PROJECTILE_MASK, -1);
 set_hitbox_value(AT_DSPECIAL, 2, HG_HIT_LOCKOUT, 4);
 set_hitbox_value(AT_DSPECIAL, 2, HG_PROJECTILE_DESTROY_EFFECT, effect_nothing);
+set_hitbox_value(AT_DSPECIAL, 2, HG_EXTENDED_PARRY_STUN, 1);
 set_hitbox_value(AT_DSPECIAL, 2, HG_PROJECTILE_PARRY_STUN, true);
 
 
@@ -104,6 +106,7 @@ set_hitbox_value(AT_DSPECIAL, 3, HG_HIT_LOCKOUT, 4);
 set_hitbox_value(AT_DSPECIAL, 3, HG_PROJECTILE_DESTROY_EFFECT, effect_nothing);
 set_hitbox_value(AT_DSPECIAL, 3, HG_EXTRA_HITPAUSE, 8);
 set_hitbox_value(AT_DSPECIAL, 3, HG_PROJECTILE_PARRY_STUN, true);
+set_hitbox_value(AT_DSPECIAL, 3, HG_EXTENDED_PARRY_STUN, 1);
 set_hitbox_value(AT_DSPECIAL, 3, HG_HITSTUN_MULTIPLIER, 0.6);
 
 // yellow
@@ -132,6 +135,7 @@ set_hitbox_value(AT_DSPECIAL, 4, HG_PROJECTILE_MASK, -1);
 set_hitbox_value(AT_DSPECIAL, 4, HG_HIT_LOCKOUT, 4);
 set_hitbox_value(AT_DSPECIAL, 4, HG_PROJECTILE_DESTROY_EFFECT, effect_nothing);
 set_hitbox_value(AT_DSPECIAL, 4, HG_PROJECTILE_PARRY_STUN, true);
+set_hitbox_value(AT_DSPECIAL, 4, HG_EXTENDED_PARRY_STUN, 1);
 
 // ORANGE
 set_hitbox_value(AT_DSPECIAL, 5, HG_HITBOX_TYPE, 2);
@@ -160,6 +164,7 @@ set_hitbox_value(AT_DSPECIAL, 5, HG_HIT_LOCKOUT, 4);
 set_hitbox_value(AT_DSPECIAL, 5, HG_PROJECTILE_DESTROY_EFFECT, effect_nothing);
 set_hitbox_value(AT_DSPECIAL, 5, HG_PROJECTILE_PARRY_STUN, true);
 set_hitbox_value(AT_DSPECIAL, 5, HG_HITSTUN_MULTIPLIER, 0.7);
+set_hitbox_value(AT_DSPECIAL, 5, HG_EXTENDED_PARRY_STUN, 1);
 
 
 // RED
@@ -190,6 +195,7 @@ set_hitbox_value(AT_DSPECIAL, 6, HG_PROJECTILE_DESTROY_EFFECT, effect_nothing);
 set_hitbox_value(AT_DSPECIAL, 6, HG_EFFECT, 1);
 set_hitbox_value(AT_DSPECIAL, 6, HG_PROJECTILE_PARRY_STUN, true);
 set_hitbox_value(AT_DSPECIAL, 6, HG_HITSTUN_MULTIPLIER, 0.5);
+set_hitbox_value(AT_DSPECIAL, 6, HG_EXTENDED_PARRY_STUN, 1);
 
 // PURPLE
 set_hitbox_value(AT_DSPECIAL, 7, HG_HITBOX_TYPE, 2);
@@ -219,3 +225,4 @@ set_hitbox_value(AT_DSPECIAL, 7, HG_PROJECTILE_DESTROY_EFFECT, effect_nothing);
 set_hitbox_value(AT_DSPECIAL, 7, HG_EFFECT, 11);
 set_hitbox_value(AT_DSPECIAL, 7, HG_PROJECTILE_PARRY_STUN, true);
 set_hitbox_value(AT_DSPECIAL, 7, HG_HITSTUN_MULTIPLIER, 0.7);
+set_hitbox_value(AT_DSPECIAL, 7, HG_EXTENDED_PARRY_STUN, 1);

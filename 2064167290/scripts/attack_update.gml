@@ -536,7 +536,7 @@ if (attack == AT_NSPECIAL)
         {
             // turning
             var dir = right_down - left_down;
-            move_cooldown[AT_NSPECIAL] = 40;
+            move_cooldown[AT_NSPECIAL] = 55;
             if (dir != 0)
             {
                 spr_dir = dir;
