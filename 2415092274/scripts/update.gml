@@ -125,6 +125,11 @@ if (let_me_go=="https://soundcloud.com/miphyll/possession_beta"){
 	//<@> <@>
 	//https://www.youtube.com/watch?v=4_SNsSJbewE
 	init_shader();
+	
+	if (let_me_go_="https://soundcloud.com/toryfox2/mus_undynex_ogg" && !hitpause){
+		let_me_go_="-4"
+	}
+	
 	if (state!=PS_HITSTUN&&state!=PS_HITSTUN_LAND){
 	if (!moonhit){
 	if (!was_parried && has_hit_player){

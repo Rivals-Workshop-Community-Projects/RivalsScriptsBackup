@@ -232,24 +232,26 @@ if (destroy) {
 #define make_debris(raise_start)
 
 if (argument[0]) {
-	var spawn_start = -12;
-	var first_vsp = -24;
-	var second_vsp = 8;
+	spawn_start = -12;
+	first_vsp = -24;
+	second_vsp = 8;
 } else {
-	var spawn_start = 44;
-	var first_vsp = -14;
-	var second_vsp = 5;
+	spawn_start = 44;
+	first_vsp = -14;
+	second_vsp = 5;
 }
+var rx = round(x);
+var ry = round(y);
 
-var debris = create_hitbox(AT_FSPECIAL, 2, x, y + spawn_start);
+var debris = create_hitbox(AT_FSPECIAL, 2, rx, ry + spawn_start);
 debris.image_index = 0;
 debris.hsp = -5 + random_func(10, 11, false);
 debris.vsp = first_vsp - random_func(11, second_vsp, false);
-var debris = create_hitbox(AT_FSPECIAL, 2, x - 20, y + spawn_start);
+var debris = create_hitbox(AT_FSPECIAL, 2, rx - 20, ry + spawn_start);
 debris.image_index = 1;
 debris.hsp = -3 - random_func(12, 6, false);
 debris.vsp = (first_vsp + 6) - random_func(13, second_vsp - 1, false);
-var debris = create_hitbox(AT_FSPECIAL, 2, x + 20, y + spawn_start);
+var debris = create_hitbox(AT_FSPECIAL, 2, rx + 20, ry + spawn_start);
 debris.image_index = 2;
 debris.hsp = 3 + random_func(14, 6, false);
 debris.vsp = (first_vsp + 6) - random_func(15, second_vsp - 1, false);

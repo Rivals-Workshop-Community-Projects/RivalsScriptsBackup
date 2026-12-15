@@ -83,7 +83,7 @@ if (attack == AT_FSPECIAL) {
 		}
 		// Spawn Barrel
 		if (window_timer == 12) {
-			var screen_y = view_get_yview();
+			var screen_y = round(view_get_yview());
 			if (instance_exists(my_barrel)) {
 				if (my_barrel.state == 0) {
 					my_barrel.moving = true;
