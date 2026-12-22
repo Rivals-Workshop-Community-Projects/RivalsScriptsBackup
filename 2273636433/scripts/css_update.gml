@@ -22,7 +22,7 @@ if instance_exists(cursor_id){
 	}
 	//Pill Logic
 	if "pill_button" in self{
-		if (cur_x > 12 + x )&& (cur_x <=  52  + x )&& (cur_y > 44 + y )&& (cur_y <=  70  + y ){		//Button Coordinates
+		if (cur_x > 15 + x )&& (cur_x <=  55  + x )&& (cur_y > 44 + y )&& (cur_y <=  70  + y ){		//Button Coordinates
 			suppress_cursor = true;
 			if menu_a_pressed  {
 				pill_button = pill_button+1;

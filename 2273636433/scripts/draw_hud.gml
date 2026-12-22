@@ -10,8 +10,8 @@ if state != PS_SPAWN {
 	} else{
 		draw_sprite(sprite_get("nspecial_proj"+ string(pill_skin)), order[pill], temp_x +197 , temp_y - 7);
 	}
-
-
 }
+
+
 
 //user_event(11); 

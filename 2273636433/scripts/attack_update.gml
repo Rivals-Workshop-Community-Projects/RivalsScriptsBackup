@@ -167,34 +167,30 @@ if(attack==AT_DSPECIAL){
 			counter=counter+1;
 		}
 		if counter > 0 	{	set_hitbox_value(AT_DSPECIAL, 2, HG_PRIORITY, 1);}
-		if counter >1 { set_hitbox_value(AT_DSPECIAL, 4, HG_PRIORITY, 3); set_hitbox_value(AT_DSPECIAL, 4, HG_BASE_KNOCKBACK, 5.5);}
+		if counter >1 { set_hitbox_value(AT_DSPECIAL, 4, HG_PRIORITY, 3); set_hitbox_value(AT_DSPECIAL, 4, HG_BASE_KNOCKBACK, 5);}
 		if(counter>2|| was_parried) && window == 2{ 
 			counter=0;
 			window=3; 
 			window_timer=0;
 		}
-		//Height Logic
+
+
+		//Height Logic 1
 		if(!was_parried){
-			if(special_pressed)&&(!hitpause) {
-				vsp-=1.75;
-				//vsp=-2.75 -has_rune("L")+ cyclone*1.5;
-			} else if (special_down)&&(!hitpause){
-				vsp-=1.5;
-				//vsp=-2.25 -has_rune("L") + cyclone*1.5;			
-			}else {
-				vsp+= 0.75 + down_hard_pressed;	
-				if (vsp >(1.5+cyclone*3+ down_hard_pressed)) { vsp = 1.5 + +cyclone*3+ down_hard_pressed;}
+			if(special_pressed || special_down )&&(!hitpause) {
+				vsp-=1.5;	
 			}
-			if vsp < (-2.75 -has_rune("L")+ cyclone*1.5){
-				vsp = -2.75 -has_rune("L")+ cyclone*1.5;
-			}
+
+			if vsp > (1.5-has_rune("L") + down_down) {vsp = 1.5 + down_down}
+			if vsp < (-2.75+has_rune("L")+cyclone*1) {vsp = -2.75+cyclone*1;}
+
 		}
 	
-		if(left_down){hsp-=.525 + !free/8;}
-		if(right_down){hsp+=.525+ !free/8;}
+		if(left_down){hsp-=.5 + !free/5;}
+		if(right_down){hsp+=.5+ !free/5;}
 
-		if hsp > (2.5 + !free + has_rune("L")*2){ hsp = 2.5 + !free + has_rune("L")*2;}
-		if hsp < (-2.5 - !free - has_rune("L")*2){ hsp = -2.5 - !free - has_rune("L")*2;}
+		if hsp > (2.5 + !free + has_rune("L")*1.5){ hsp = 2.5 + !free + has_rune("L")*1.5;}
+		if hsp < (-2.5 - !free - has_rune("L")*1.5){ hsp = -2.5 - !free - has_rune("L")*1.5;}
 
 	}
 
@@ -206,7 +202,7 @@ if(attack==AT_DSPECIAL){
 	}
 
 	if window == 3 && window_timer ==6 && free && !hitpause &&!was_parried{
-		vsp-=2.5;
+		vsp-=3;		//Boost
 	}
 
 	if window == 4 && window_timer ==1{
@@ -218,8 +214,8 @@ if(attack==AT_DSPECIAL){
 			spawn_dust_fx( x +2*spr_dir, y, asset_get("fx_land_bg"), 16);
 			dust_draw = 1;
 		}
-		if vsp >5.5 {
-			vsp = 5.5;
+		if vsp >6 {
+			vsp = 6;
 		}
 		if window_timer >7 {
 			can_wall_jump = true;
@@ -237,10 +233,12 @@ if attack == AT_FSTRONG {
 }
 
 
+
 //STRONG CHARGE SOUND EFFECT
 
-if ((attack == AT_FSTRONG|| attack == AT_DSTRONG || attack == AT_USTRONG) && window == 1) {
-	if strong_charge ==1 {
+if (attack == AT_FSTRONG|| attack == AT_DSTRONG || attack == AT_USTRONG) {
+	move_cooldown[attack] = 4;
+	if window == 1 && strong_charge ==1 {
 		sound_play(sound_get("strong_charge"));
 	}
 }
@@ -365,6 +363,15 @@ if (attack == AT_FSPECIAL && window == 2 && done_reflecting_article == 0 ) {
 	}
 }
 
+
+//----------- FS Buddy---------
+
+if attack == 49{
+	if window == 1{
+		vsp = vsp*0.6;
+		hsp = hsp*0.6;
+	}
+}
 
 //-----------------------------------------------------RUNE LOGIC PART 1 ---------------------------------------------
 

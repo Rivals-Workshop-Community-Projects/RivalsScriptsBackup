@@ -117,13 +117,13 @@ switch(state)
                                 set_attack(AT_USPECIAL_2);
                                 pHurtBox.sprite_index = sprite_get("uspecial_endlag_hit_hurt")
                             }
+							
+							var eff = spawn_hit_fx( x , other.y - 8, doll_eyes_effect );
+							eff.depth = other.depth - 1;
+							eff.spr_dir = 1;
                         }
                         
                         cant_be_hit = 20;
-                        
-                        var eff = spawn_hit_fx( other.x , other.y - 8, doll_eyes_effect );
-                        eff.depth = other.depth - 1;
-                        eff.spr_dir = 1;
                         
                     }
                 
@@ -209,7 +209,7 @@ switch(state)
         {
             state = 2;
             attack_target = noone; // NEw
-            attack_culprit = self; // NEW
+            attack_culprit = player_id; // NEW
         }
     
     break;

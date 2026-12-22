@@ -141,7 +141,7 @@ switch(order[pill]){
 
 //-------------------------------------------------Variable Resets----------------------------------------------
 
-if state == PS_DOUBLE_JUMP || state == PS_WALL_JUMP || state == PS_HITSTUN || state == PS_RESPAWN || !free{
+if  state == PS_WALL_JUMP || state == PS_HITSTUN || state == PS_RESPAWN || !free{
 	cape = 0;
 	cyclone = 0;
 	shoryuken = 0;
@@ -408,35 +408,15 @@ if (has_rune ("L"))|| ((has_rune ("N")) )&& (has_rune ("I")) {
 //------------------------------------------------------------------------KIRBY LOGIC --------------------------
 if swallowed { //Kirby ability script starts here
 	swallowed = 0
-	kirby_pill = order[pill];
+	
 	//Define any assets kirby might need to grab from YOUR CHARACTER
+	kirby_pill = order[pill];
 	var ability_spr = sprite_get("kirbyability");
 	var ability_hurt = sprite_get("kirbyability_hurt");
 	var ability_icon = sprite_get("nspecial_proj1");
+	var kirby_icon =  sprite_get("pill_icons");
 	var pick_pill = order[pill];
-		switch (pick_pill){
-			case 1: 
-				var kirby_icon =   sprite_get("icon");
-				break;
-			case 2: 
-				var kirby_icon =   sprite_get("icon2");
-				break;
-			case 3: 
-				var kirby_icon =   sprite_get("icon3");
-				break;
-			case 4: 
-				var kirby_icon =   sprite_get("icon4");
-				break;
-			case 5: 
-				var kirby_icon =   sprite_get("icon5");
-				break;
-			case 6: 
-				var kirby_icon =   sprite_get("icon6");
-				break;
-			default: 
-				var kirby_icon =   sprite_get("icon4");
-				break;
-		}
+	//newicon = kirby_icon; //Optional, replaces the kirby ability icon
 
 	var ability_pill = sound_get("sfx_pill");
 	var ability_chungus = sound_get("pill_hit");
@@ -537,49 +517,44 @@ if swallowed { //Kirby ability script starts here
 				break;
 		}
 
-
 		newicon = kirby_icon; //Optional, replaces the kirby ability icon
 	} //Kirby ability script ends here
 }
-// Hitbox update
+
+//Attack update & Hitbox Update
 if enemykirby != undefined { //if kirby is in a match & swallowed
 	with oPlayer { //Run through all players
 		if get_hitbox_value(AT_EXTRA_3, 1, HG_PRIORITY) == 19 {			//Random value to identify Kirby
-		kirby_pill=other.kirby_pill;
-			with pHitBox {
-				if attack == AT_EXTRA_3 && type == 2 {
-					if hitbox_timer == 1 { floor_pos = 0}
-					image_index = player_id.kirby_pill;
-					//ANIMATION
-					proj_angle = (hitbox_timer*(abs(hsp)+1))*-spr_dir;
-					//BOUNCE
-					if !free{
-						floor_pos = y;
+			kirby_pill=other.kirby_pill;
+			if (state == PS_ATTACK_AIR || state == PS_ATTACK_GROUND)  {
+				if (attack == AT_EXTRA_3) {			//PILL LOGIC
+					if window == 1  && window_timer <5 {
+						if left_down{spr_dir =-1;}
+						if right_down{spr_dir =1;}
 					}
-					if y == floor_pos {
-						 vsp = -8.5;
-						 floor_pos = 0;
-					} 
+					if  window == 3{
+						move_cooldown[AT_EXTRA_3] = 40;
+						move_cooldown[AT_NSPECIAL] = 40;
+					}
 				}
 			}
+
 		}
 	}
-}
-
-//Attack update
-if enemykirby != undefined { //if kirby is in a match & swallowed
-	with oPlayer { //Run through all players
-		if (state == PS_ATTACK_AIR || state == PS_ATTACK_GROUND)  {
-			if (attack == AT_EXTRA_3) {			//PILL LOGIC
-				if window == 1  && window_timer <5 {
-					if left_down{spr_dir =-1;}
-					if right_down{spr_dir =1;}
-				}
-				if  window == 3{
-					move_cooldown[AT_EXTRA_3] = 40;
-					move_cooldown[AT_NSPECIAL] = 40;
-				}
+	with pHitBox {
+		if attack == AT_EXTRA_3 && type == 2{
+			image_index = other.kirby_pill;
+			if hitbox_timer <= 1 { floor_pos = 0}
+			//ANIMATION
+			proj_angle = (hitbox_timer*(abs(hsp)+1))*-spr_dir;
+			//BOUNCE
+			if !free{
+				floor_pos = y;
 			}
+			if y == floor_pos {
+				vsp = -8.5;
+				floor_pos = 0;
+			} 
 		}
 	}
 }

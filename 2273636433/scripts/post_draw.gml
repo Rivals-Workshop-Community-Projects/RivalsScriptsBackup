@@ -6,7 +6,7 @@
 //draw_debug_text(x , y-60 , string(done_reflecting_article));
 //draw_debug_text(x ,y+20, string(previo[0]));
 //draw_debug_text(x , y-80 , string(phone_blastzone_r));
-
+//draw_debug_text(x , y-20 , string(hsp));
 /*
 with pHitBox{ //i was here
 	//draw_debug_text(x +30 , y , string(id%1000));

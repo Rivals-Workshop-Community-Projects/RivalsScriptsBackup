@@ -3,6 +3,9 @@ var temp_y = y + 9;
 
 shader_end();
 
+// Tracker Offset
+sprite_change_offset("Tracker", 7, 0);
+
 //CCS Button Variables
 voice_button = 0;
 

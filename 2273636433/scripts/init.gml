@@ -84,8 +84,8 @@ techroll_speed = 9;
 
 //airdodge animation frames
 air_dodge_startup_frames = 1;
-air_dodge_active_frames = 4;
-air_dodge_recovery_frames = 2;
+air_dodge_active_frames = 3;
+air_dodge_recovery_frames = 3;
 air_dodge_speed = 7.5;
 
 //roll animation frames
@@ -233,6 +233,7 @@ feri_costume = sprite_get("cringesupport");
 sprite_change_offset("cringesupport", 84, 113);
 
 wily_robotmaster_img = sprite_get("Wily_Castle_DMM");
+ror_win_text = "..in the end, he was Doctor Mario and he was saving lives." //replace with custom line
 
 //fire support
 fire_taunt = sprite_get("firechungus");
@@ -243,6 +244,13 @@ fire_taunt_sound_frame = 1;
 
 fs_display = 180;
 doc_score = 0;		
+
+//Isabelle Pocket:
+pocketed_icons = sprite_get("pill_icons");
+pocketed_sprite_x = 12;
+pocketed_sprite_y = -36;
+pocketed_icons_index = 0;
+pocketed_icons_small = false;
 
 hit_player_event = 2;
 

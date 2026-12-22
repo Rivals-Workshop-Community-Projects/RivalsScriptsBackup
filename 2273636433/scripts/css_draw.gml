@@ -26,10 +26,22 @@ if get_player_color(player) ==11 || get_player_color(player) ==12 {
 	draw_sprite( sprite_get("sound_toggle"), voice_button, x + 18, y+86);
 }
 
-draw_sprite( sprite_get("pill_select"), pill_button, x + 14, y+48);
-textDraw(x+17, y+72, "fName",c_white, 0, 1000, 1, true, 1,"Pill " + string(pill_button))
+draw_sprite( sprite_get("pill_select"), pill_button, x + 17, y+48);
 
+if pill_button == 1{
 
+    if get_player_hud_color(player) != 08421504{ textDraw(x+14, y+72, "fName",c_white, 0, 1000, 1, true, 1,"Select");}      //Not a CPU
+    else{ textDraw(x+10, y+72, "fName",c_white, 0, 1000, 1, true, 1,"Default"); }
+}else{
+    textDraw(x+20, y+72, "fName",c_white, 0, 1000, 1, true, 1,"Pill " + string(pill_button-1));
+}
+
+//Flair Arrows
+
+if get_player_hud_color(player) != 08421504{    //Not a CPU
+    draw_sprite_ext(sprite_get("Tracker"), 0, x + 18, y + 59 + sin(get_gameplay_time()/12)*4, 1, 1, 270, get_player_hud_color(player), 1);
+    draw_sprite_ext(sprite_get("Tracker"), 0, x + 54, y + 59 + sin(get_gameplay_time()/12)*4, 1, 1 , 90, get_player_hud_color(player), 1);
+}
 
 #define textDraw(x, y, font, color, lineb, linew, scale, outline, alpha, string)
 

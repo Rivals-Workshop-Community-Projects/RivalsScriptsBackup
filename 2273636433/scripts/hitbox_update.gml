@@ -240,6 +240,7 @@ if attack == AT_NSPECIAL{
 		if abs(x - player_id.x)<56{
 			if abs(y - (player_id.y - 36))<56{
 				grav = 0.56;
+				
 				x = player_id.x;
 				y = player_id.y - 40;
 				vsp = - 15;
@@ -364,6 +365,18 @@ if forced == 1 {
 if !("in_adventure" in player_id) {
 	if y > player_id.phone_blastzone_b + + 300 {
 		destroyed = true;
+	}
+}
+
+
+//Isabelle compatibility
+with(oPlayer){
+	if(url == 3791302003 && id != other.id && nspecial_pocket_status.ref == other){
+		with(other){ 
+			if(attack = AT_NSPECIAL){
+			player_id.pocketed_icons_index = image_index;
+			}
+		}
 	}
 }
 

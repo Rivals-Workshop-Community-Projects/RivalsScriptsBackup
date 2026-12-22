@@ -29,8 +29,8 @@ set_window_value(AT_FSTRONG, 3, AG_WINDOW_ANIM_FRAMES, 3);
 set_window_value(AT_FSTRONG, 3, AG_WINDOW_ANIM_FRAME_START, 4);
 
 set_window_value(AT_FSTRONG, 4, AG_WINDOW_TYPE, 1);
-set_window_value(AT_FSTRONG, 4, AG_WINDOW_LENGTH, 18);
-set_window_value(AT_FSTRONG, 4, AG_WINDOW_ANIM_FRAMES, 3);
+set_window_value(AT_FSTRONG, 4, AG_WINDOW_LENGTH, 19);
+set_window_value(AT_FSTRONG, 4, AG_WINDOW_ANIM_FRAMES, 4);
 set_window_value(AT_FSTRONG, 4, AG_WINDOW_ANIM_FRAME_START, 7);
 set_window_value(AT_FSTRONG, 4, AG_WINDOW_HAS_WHIFFLAG, 1);
 
