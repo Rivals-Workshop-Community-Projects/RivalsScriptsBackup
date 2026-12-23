@@ -13,12 +13,20 @@ switch (attack){
         }
         break;
     
-    case AT_FSPECIAL:
+    case AT_NSPECIAL_2:
+        my_vfx = player_id.vfx_shuriken;
+        break;
+    
+    case AT_FSPECIAL_AIR:
         if(hbox_num == 2){
             custom_friction = 0;
             max_hsp = hsp;
             max_vsp = vsp;
         }
+        break;
+    
+    case AT_DSPECIAL_2:
+        my_vfx = player_id.vfx_rslash;
         break;
 
 }

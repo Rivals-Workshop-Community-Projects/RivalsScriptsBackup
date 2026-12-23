@@ -2,7 +2,7 @@ set_attack_value(AT_BAIR, AG_CATEGORY, 1);
 set_attack_value(AT_BAIR, AG_SPRITE, sprite_get("bair"));
 set_attack_value(AT_BAIR, AG_NUM_WINDOWS, 3);
 set_attack_value(AT_BAIR, AG_HAS_LANDING_LAG, 1);
-set_attack_value(AT_BAIR, AG_LANDING_LAG, 10);
+set_attack_value(AT_BAIR, AG_LANDING_LAG, 8);
 set_attack_value(AT_BAIR, AG_HURTBOX_SPRITE, sprite_get("bair_hurt"));
 
 set_window_value(AT_BAIR, 1, AG_WINDOW_LENGTH, 10);
@@ -30,7 +30,7 @@ set_hitbox_value(AT_BAIR, 1, HG_HITBOX_Y, -19);
 set_hitbox_value(AT_BAIR, 1, HG_WIDTH, 79);
 set_hitbox_value(AT_BAIR, 1, HG_HEIGHT, 49);
 set_hitbox_value(AT_BAIR, 1, HG_PRIORITY, 2);
-set_hitbox_value(AT_BAIR, 1, HG_DAMAGE, 6);
+set_hitbox_value(AT_BAIR, 1, HG_DAMAGE, 8);
 set_hitbox_value(AT_BAIR, 1, HG_ANGLE, 140);
 set_hitbox_value(AT_BAIR, 1, HG_BASE_KNOCKBACK, 7);
 set_hitbox_value(AT_BAIR, 1, HG_KNOCKBACK_SCALING, 0.85);

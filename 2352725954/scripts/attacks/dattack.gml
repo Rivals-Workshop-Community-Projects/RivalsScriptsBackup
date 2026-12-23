@@ -18,12 +18,12 @@ set_window_value(AT_DATTACK, 2, AG_WINDOW_ANIM_FRAME_START, 1);
 set_window_value(AT_DATTACK, 3, AG_WINDOW_HAS_CUSTOM_FRICTION, 1);
 set_window_value(AT_DATTACK, 3, AG_WINDOW_CUSTOM_GROUND_FRICTION, 0.2);
 
-set_window_value(AT_DATTACK, 3, AG_WINDOW_LENGTH, 22);
+set_window_value(AT_DATTACK, 3, AG_WINDOW_LENGTH, 16);
 set_window_value(AT_DATTACK, 3, AG_WINDOW_ANIM_FRAMES, 3);
 set_window_value(AT_DATTACK, 3, AG_WINDOW_ANIM_FRAME_START, 3);
 set_window_value(AT_DATTACK, 3, AG_WINDOW_HAS_WHIFFLAG, 1);
 set_window_value(AT_DATTACK, 3, AG_WINDOW_HAS_CUSTOM_FRICTION, 1);
-set_window_value(AT_DATTACK, 3, AG_WINDOW_CUSTOM_GROUND_FRICTION, 0.2);
+set_window_value(AT_DATTACK, 3, AG_WINDOW_CUSTOM_GROUND_FRICTION, 0.3);
 
 
 set_num_hitboxes(AT_DATTACK, 1);
@@ -39,7 +39,7 @@ set_hitbox_value(AT_DATTACK, 1, HG_HEIGHT, 67);
 set_hitbox_value(AT_DATTACK, 1, HG_DAMAGE, 7);
 set_hitbox_value(AT_DATTACK, 1, HG_PRIORITY, 2);
 set_hitbox_value(AT_DATTACK, 1, HG_ANGLE, 361);
-set_hitbox_value(AT_DATTACK, 1, HG_BASE_KNOCKBACK, 9);
+set_hitbox_value(AT_DATTACK, 1, HG_BASE_KNOCKBACK, 7);
 set_hitbox_value(AT_DATTACK, 1, HG_KNOCKBACK_SCALING, .5);
 set_hitbox_value(AT_DATTACK, 1, HG_BASE_HITPAUSE, 10);
 set_hitbox_value(AT_DATTACK, 1, HG_HITPAUSE_SCALING, .5);

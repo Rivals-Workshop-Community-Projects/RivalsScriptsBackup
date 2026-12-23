@@ -15,7 +15,7 @@ switch(my_hitboxID.attack)
         my_hitboxID.flipped *= -1;
         break;
     
-    case AT_FSPECIAL:       //Chakram
+    case AT_FSPECIAL_AIR:       //Chakram
         switch (my_hitboxID.hbox_num){
             
             case 1:
@@ -33,6 +33,11 @@ switch(my_hitboxID.attack)
                 my_hitboxID.max_hsp *= -1.25;
                 break;
         }
+        break;
+    
+    case AT_FSPECIAL:
+    case AT_DSPECIAL_AIR:
+        hsp = 0;
         break;
     
 }

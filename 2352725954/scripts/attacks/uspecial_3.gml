@@ -99,7 +99,7 @@ set_hitbox_value(AT_USPECIAL_3, 1, HG_PRIORITY, 1);
 set_hitbox_value(AT_USPECIAL_3, 1, HG_DAMAGE, 9); //13 at max charge
 set_hitbox_value(AT_USPECIAL_3, 1, HG_ANGLE, 361);
 set_hitbox_value(AT_USPECIAL_3, 1, HG_BASE_KNOCKBACK, 7); //8 at max charge
-set_hitbox_value(AT_USPECIAL_3, 1, HG_KNOCKBACK_SCALING, .75); //.95 at max charge
+set_hitbox_value(AT_USPECIAL_3, 1, HG_KNOCKBACK_SCALING, .9); //.95 at max charge
 set_hitbox_value(AT_USPECIAL_3, 1, HG_BASE_HITPAUSE, 12);
 set_hitbox_value(AT_USPECIAL_3, 1, HG_HITPAUSE_SCALING, .6);
 set_hitbox_value(AT_USPECIAL_3, 1, HG_VISUAL_EFFECT, 305);
@@ -197,8 +197,8 @@ set_hitbox_value(AT_USPECIAL_3, 8, HG_HEIGHT, 50);
 set_hitbox_value(AT_USPECIAL_3, 8, HG_HITBOX_GROUP, -1);
 set_hitbox_value(AT_USPECIAL_3, 8, HG_PRIORITY, 1);
 set_hitbox_value(AT_USPECIAL_3, 8, HG_DAMAGE, 1);
-set_hitbox_value(AT_USPECIAL_3, 8, HG_ANGLE, 90); //was 95
-set_hitbox_value(AT_USPECIAL_3, 8, HG_BASE_KNOCKBACK, 7.5); //was 8
+set_hitbox_value(AT_USPECIAL_3, 8, HG_ANGLE, 80); //was 90
+set_hitbox_value(AT_USPECIAL_3, 8, HG_BASE_KNOCKBACK, 7); //was 7.5
 set_hitbox_value(AT_USPECIAL_3, 8, HG_BASE_HITPAUSE, 3);
 set_hitbox_value(AT_USPECIAL_3, 8, HG_VISUAL_EFFECT, 301);
 set_hitbox_value(AT_USPECIAL_3, 8, HG_HIT_SFX, sound_get("sfx_swordlight"));
@@ -216,7 +216,7 @@ set_hitbox_value(AT_USPECIAL_3, 9, HG_HITBOX_GROUP, -1);
 set_hitbox_value(AT_USPECIAL_3, 9, HG_PRIORITY, 1);
 set_hitbox_value(AT_USPECIAL_3, 9, HG_DAMAGE, 1);
 set_hitbox_value(AT_USPECIAL_3, 9, HG_ANGLE, 45); //was 40
-set_hitbox_value(AT_USPECIAL_3, 9, HG_BASE_KNOCKBACK, 9);
+set_hitbox_value(AT_USPECIAL_3, 9, HG_BASE_KNOCKBACK, 8.5); //was 9
 set_hitbox_value(AT_USPECIAL_3, 9, HG_BASE_HITPAUSE, 3);
 set_hitbox_value(AT_USPECIAL_3, 9, HG_VISUAL_EFFECT, 301);
 set_hitbox_value(AT_USPECIAL_3, 9, HG_HIT_SFX, sound_get("sfx_swordlight"));
@@ -231,8 +231,8 @@ set_hitbox_value(AT_USPECIAL_3, 10, HG_HITBOX_Y, -36);
 set_hitbox_value(AT_USPECIAL_3, 10, HG_HITBOX_GROUP, -1);
 set_hitbox_value(AT_USPECIAL_3, 10, HG_PRIORITY, 1);
 set_hitbox_value(AT_USPECIAL_3, 10, HG_DAMAGE, 1);
-set_hitbox_value(AT_USPECIAL_3, 10, HG_ANGLE, 32); //was 32
-set_hitbox_value(AT_USPECIAL_3, 10, HG_BASE_KNOCKBACK, 11); //was 11
+set_hitbox_value(AT_USPECIAL_3, 10, HG_ANGLE, 28); //was 32
+set_hitbox_value(AT_USPECIAL_3, 10, HG_BASE_KNOCKBACK, 12); //was 11
 set_hitbox_value(AT_USPECIAL_3, 10, HG_BASE_HITPAUSE, 3);
 set_hitbox_value(AT_USPECIAL_3, 10, HG_VISUAL_EFFECT, 301);
 set_hitbox_value(AT_USPECIAL_3, 10, HG_HIT_SFX, sound_get("sfx_swordlight"));
@@ -246,13 +246,13 @@ set_hitbox_value(AT_USPECIAL_3, 11, HG_HITBOX_X, 57);
 set_hitbox_value(AT_USPECIAL_3, 11, HG_HITBOX_Y, -65);
 set_hitbox_value(AT_USPECIAL_3, 11, HG_WIDTH, 95);
 set_hitbox_value(AT_USPECIAL_3, 11, HG_HEIGHT, 95);
-set_hitbox_value(AT_USPECIAL_3, 11, HG_PRIORITY, 1);
+set_hitbox_value(AT_USPECIAL_3, 11, HG_PRIORITY, 2);
 set_hitbox_value(AT_USPECIAL_3, 11, HG_DAMAGE, 3);
 set_hitbox_value(AT_USPECIAL_3, 11, HG_ANGLE, 40);
 set_hitbox_value(AT_USPECIAL_3, 11, HG_BASE_KNOCKBACK, 7);
 set_hitbox_value(AT_USPECIAL_3, 11, HG_KNOCKBACK_SCALING, .75);
 set_hitbox_value(AT_USPECIAL_3, 11, HG_BASE_HITPAUSE, 9);
-set_hitbox_value(AT_USPECIAL_3, 11, HG_HITPAUSE_SCALING, .4);
+set_hitbox_value(AT_USPECIAL_3, 11, HG_HITPAUSE_SCALING, .7);
 set_hitbox_value(AT_USPECIAL_3, 11, HG_VISUAL_EFFECT, 305);
 set_hitbox_value(AT_USPECIAL_3, 11, HG_HIT_SFX, sound_get("sfx_swordheavy"));
 set_hitbox_value(AT_USPECIAL_3, 11, HG_HITBOX_GROUP, 1);
@@ -272,7 +272,7 @@ set_hitbox_value(AT_USPECIAL_3, 12, HG_ANGLE, 40);
 set_hitbox_value(AT_USPECIAL_3, 12, HG_BASE_KNOCKBACK, 7);
 set_hitbox_value(AT_USPECIAL_3, 12, HG_KNOCKBACK_SCALING, .75);
 set_hitbox_value(AT_USPECIAL_3, 12, HG_BASE_HITPAUSE, 9);
-set_hitbox_value(AT_USPECIAL_3, 12, HG_HITPAUSE_SCALING, .4);
+set_hitbox_value(AT_USPECIAL_3, 12, HG_HITPAUSE_SCALING, .7);
 set_hitbox_value(AT_USPECIAL_3, 12, HG_VISUAL_EFFECT, 305);
 set_hitbox_value(AT_USPECIAL_3, 12, HG_HIT_SFX, sound_get("sfx_swordheavy"));
 set_hitbox_value(AT_USPECIAL_3, 12, HG_HITBOX_GROUP, 1);

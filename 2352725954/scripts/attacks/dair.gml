@@ -5,7 +5,7 @@ set_attack_value(AT_DAIR, AG_HAS_LANDING_LAG, 1);
 set_attack_value(AT_DAIR, AG_LANDING_LAG, 6);
 //Lag when landing "normally" is 6f (9 with whifflag)
 //Lag when landing with the hitbox is 18 (like 25 or so with whifflag)
-//Landing hitbox active frames 2 - 3
+//Landing hitbox active frames 1 - 3
 set_attack_value(AT_DAIR, AG_OFF_LEDGE, 1);
 set_attack_value(AT_DAIR, AG_HURTBOX_SPRITE, sprite_get("dair_hurt"));
 
@@ -60,10 +60,9 @@ set_hitbox_value(AT_DAIR, 1, HG_HEIGHT, 67);
 set_hitbox_value(AT_DAIR, 1, HG_SHAPE, 0);
 set_hitbox_value(AT_DAIR, 1, HG_PRIORITY, 1);
 set_hitbox_value(AT_DAIR, 1, HG_DAMAGE, 2);
-set_hitbox_value(AT_DAIR, 1, HG_ANGLE, 250);
-set_hitbox_value(AT_DAIR, 1, HG_ANGLE_FLIPPER, 4);
-set_hitbox_value(AT_DAIR, 1, HG_BASE_KNOCKBACK, 6.5);
-set_hitbox_value(AT_DAIR, 1, HG_KNOCKBACK_SCALING, 0.25);
+set_hitbox_value(AT_DAIR, 1, HG_ANGLE, 270);
+set_hitbox_value(AT_DAIR, 1, HG_BASE_KNOCKBACK, 4);
+set_hitbox_value(AT_DAIR, 1, HG_KNOCKBACK_SCALING, 0.3);
 set_hitbox_value(AT_DAIR, 1, HG_BASE_HITPAUSE, 4);
 set_hitbox_value(AT_DAIR, 1, HG_HIT_SFX, sound_get("sfx_swordmedium"));
 set_hitbox_value(AT_DAIR, 1, HG_TECHABLE, 3);
@@ -108,8 +107,8 @@ set_hitbox_value(AT_DAIR, 5, HG_HITBOX_GROUP, -1);
 
 //Landing
 set_hitbox_value(AT_DAIR, 6, HG_HITBOX_TYPE, 1);
-set_hitbox_value(AT_DAIR, 6, HG_WINDOW, 4);
-set_hitbox_value(AT_DAIR, 6, HG_WINDOW_CREATION_FRAME, 1);
+set_hitbox_value(AT_DAIR, 6, HG_WINDOW, 10);
+set_hitbox_value(AT_DAIR, 6, HG_WINDOW_CREATION_FRAME, 0);
 set_hitbox_value(AT_DAIR, 6, HG_LIFETIME, 3);
 set_hitbox_value(AT_DAIR, 6, HG_HITBOX_X, 13);
 set_hitbox_value(AT_DAIR, 6, HG_HITBOX_Y, -18);
@@ -119,9 +118,11 @@ set_hitbox_value(AT_DAIR, 6, HG_HEIGHT, 43);
 set_hitbox_value(AT_DAIR, 6, HG_SHAPE, 0);
 set_hitbox_value(AT_DAIR, 6, HG_PRIORITY, 2);
 set_hitbox_value(AT_DAIR, 6, HG_DAMAGE, 2);
-set_hitbox_value(AT_DAIR, 6, HG_ANGLE, 40);
+set_hitbox_value(AT_DAIR, 6, HG_ANGLE, 45);
 set_hitbox_value(AT_DAIR, 6, HG_ANGLE_FLIPPER, 3);
 set_hitbox_value(AT_DAIR, 6, HG_BASE_KNOCKBACK, 8);
 set_hitbox_value(AT_DAIR, 6, HG_KNOCKBACK_SCALING, 0.65);
-set_hitbox_value(AT_DAIR, 6, HG_BASE_HITPAUSE, 10);
-set_hitbox_value(AT_DAIR, 6, HG_HITPAUSE_SCALING, 0.4);
+set_hitbox_value(AT_DAIR, 6, HG_BASE_HITPAUSE, 8);
+set_hitbox_value(AT_DAIR, 6, HG_HITPAUSE_SCALING, 0.7);
+set_hitbox_value(AT_DAIR, 6, HG_VISUAL_EFFECT, 304);
+set_hitbox_value(AT_DAIR, 6, HG_HIT_SFX, asset_get("sfx_blow_heavy1"));

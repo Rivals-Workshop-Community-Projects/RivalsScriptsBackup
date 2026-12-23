@@ -34,7 +34,7 @@ set_color_profile_slot_range( 7, 2, 11, 11 );
 
 
 // ALTERNATE COLORS
-set_num_palettes( 11 );
+set_num_palettes( 13 );
 
 // brawler
 set_color_profile_slot( 1, 0, 230, 76, 77 ); //shirt
@@ -135,6 +135,26 @@ set_color_profile_slot( 10, 4, 83, 122, 61 ); //scabbard
 set_color_profile_slot( 10, 5, 168, 186, 75 ); //hair
 set_color_profile_slot( 10, 6, 210, 226, 155 ); //hilt
 set_color_profile_slot( 10, 7, 210, 226, 155 ); //skin
+
+// boundless
+set_color_profile_slot( 11, 0, 140, 27, 168 ); //shirt
+set_color_profile_slot( 11, 1, 224, 64, 56 ); //metal
+set_color_profile_slot( 11, 2, 97, 45, 74 ); //leather
+set_color_profile_slot( 11, 3, 44, 41, 54 ); //pants
+set_color_profile_slot( 11, 4, 44, 41, 54 ); //scabbard
+set_color_profile_slot( 11, 5, 125, 52, 16 ); //hair
+set_color_profile_slot( 11, 6, 145, 77, 137 ); //hilt
+set_color_profile_slot( 11, 7, 254, 195, 152 ); //skin
+
+// crispy
+set_color_profile_slot( 12, 0, 0, 103, 102 ); //shirt
+set_color_profile_slot( 12, 1, 125, 179, 241 ); //metal
+set_color_profile_slot( 12, 2, 16, 76, 148 ); //leather
+set_color_profile_slot( 12, 3, 130, 55, 2 ); //pants
+set_color_profile_slot( 12, 4, 60, 56, 52 ); //scabbard
+set_color_profile_slot( 12, 5, 60, 56, 52 ); //hair
+set_color_profile_slot( 12, 6, 207, 114, 0 ); //hilt
+set_color_profile_slot( 12, 7, 242, 153, 99 ); //skin
 
 
 /* This is a comment used by that one RoA colors.gml generator tool to store palette data. You can safely keep it in your colors.gml if you plan to re-use the tool later, or safely remove it if you don't.

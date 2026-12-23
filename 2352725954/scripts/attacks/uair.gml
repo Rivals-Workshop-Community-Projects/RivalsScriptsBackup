@@ -2,7 +2,7 @@ set_attack_value(AT_UAIR, AG_CATEGORY, 1);
 set_attack_value(AT_UAIR, AG_SPRITE, sprite_get("uair"));
 set_attack_value(AT_UAIR, AG_NUM_WINDOWS, 4);
 set_attack_value(AT_UAIR, AG_HAS_LANDING_LAG, 1);
-set_attack_value(AT_UAIR, AG_LANDING_LAG, 12);
+set_attack_value(AT_UAIR, AG_LANDING_LAG, 8);
 set_attack_value(AT_UAIR, AG_HURTBOX_SPRITE, sprite_get("uair_hurt"));
 
 set_window_value(AT_UAIR, 1, AG_WINDOW_LENGTH, 10);
@@ -19,9 +19,10 @@ set_window_value(AT_UAIR, 3, AG_WINDOW_LENGTH, 10);
 set_window_value(AT_UAIR, 3, AG_WINDOW_ANIM_FRAMES, 3);
 set_window_value(AT_UAIR, 3, AG_WINDOW_ANIM_FRAME_START, 3);
 
-set_window_value(AT_UAIR, 4, AG_WINDOW_LENGTH, 15);
+set_window_value(AT_UAIR, 4, AG_WINDOW_LENGTH, 13);
 set_window_value(AT_UAIR, 4, AG_WINDOW_ANIM_FRAMES, 3);
 set_window_value(AT_UAIR, 4, AG_WINDOW_ANIM_FRAME_START, 6);
+set_window_value(AT_UAIR, 4, AG_WINDOW_HAS_WHIFFLAG, 1);
 
 set_num_hitboxes(AT_UAIR, 2);
 
@@ -40,7 +41,7 @@ set_hitbox_value(AT_UAIR, 1, HG_BASE_KNOCKBACK, 7);
 set_hitbox_value(AT_UAIR, 1, HG_KNOCKBACK_SCALING, .8);
 set_hitbox_value(AT_UAIR, 1, HG_BASE_HITPAUSE, 8);
 set_hitbox_value(AT_UAIR, 1, HG_HITPAUSE_SCALING, .7);
-set_hitbox_value(AT_UAIR, 1, HG_VISUAL_EFFECT, 305);
+set_hitbox_value(AT_UAIR, 1, HG_VISUAL_EFFECT, 304);
 set_hitbox_value(AT_UAIR, 1, HG_VISUAL_EFFECT_Y_OFFSET, -15);
 set_hitbox_value(AT_UAIR, 1, HG_HIT_SFX, sound_get("sfx_swordheavy"));
 

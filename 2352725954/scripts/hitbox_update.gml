@@ -13,10 +13,52 @@ switch (attack){
             }
         }
         break;
+        
+    case AT_NSPECIAL_2:
+        switch (hitbox_timer){
+            
+            case 4:
+                hitstun_factor = 1;
+                damage = 2;
+                kb_value = 3;
+                kb_scale = 0.1;
+                hitpause = 3;
+                hitpause_growth = 0.1;
+                //spawn_hit_fx(x, y, 113);
+                break;
+            
+            case 14:
+                hitstun_factor = 1;
+                damage = 5;
+                kb_value = 5;
+                kb_scale = 0.1;
+                hitpause = 6;
+                hitpause_growth = 0.2;
+                sound_effect = sound_get("sfx_swordmedium");
+                //spawn_hit_fx(x, y, 113);
+                break;
+            
+            case 24:
+                hitstun_factor = 1;
+                damage = 7;
+                kb_value = 7;
+                kb_scale = 0.2;
+                hitpause = 9;
+                hitpause_growth = 0.3;
+                sound_effect = sound_get("sfx_swordheavy");
+                //spawn_hit_fx(x, y, 113);
+                break;
+            
+        }
+        if(hitbox_timer % 2 == 0){
+            spawn_hit_fx(x, y, my_vfx);
+        }
+        break;
     
-    case AT_FSPECIAL:
-        player_id.move_cooldown[player_id.AT_FSPECIAL_3] = 30;
-        if(!free){
+    case AT_FSPECIAL_AIR:
+        player_id.move_cooldown[player_id.AT_FSPECIAL_3] = 45;
+        if(!free || (hbox_num == 2 && hitbox_timer == length-1)){
+            destroy_fx = 14;
             destroyed = true;
         }
         if(hbox_num == 2){
@@ -25,9 +67,9 @@ switch (attack){
                 case 16:
                    custom_friction = 0.05;
                    break;
-                case 36:
-                    kb_angle = 130
-                    break;
+                //case 36:
+                //    kb_angle = 130
+                //    break;
              
                 case 56:
                     custom_friction = 0;
@@ -38,11 +80,17 @@ switch (attack){
                 hsp -= (max_hsp * custom_friction);
                 vsp -= (max_vsp * custom_friction);
             }
-            if(hitbox_timer % 9 == 0 && hit_priority > 0){
+            if(hitbox_timer % 12 == 0 && hit_priority > 0){
                 for (var i = 0; i < 20; i++){
                     can_hit[i] = 1;
                 }
             }
+        }
+        break;
+    
+    case AT_DSPECIAL_2:
+        if(hitbox_timer == length-2){
+            destroyed = true;
         }
         break;
     
