@@ -100,6 +100,9 @@ sprite_change_offset("codec_cinna", 36, 64);
 sprite_change_offset("codec_bbot", 36, 64);
 sprite_change_offset("codec_mozza", 36, 64);
 sprite_change_offset("codec_troops", 36, 64);
+sprite_change_offset("codec_fowle", 36, 64);
+sprite_change_offset("codec_tripp", 36, 64);
+
 sprite_change_offset("codecbox", 8, 74);
 
 sprite_change_offset("rc", 6, 6);

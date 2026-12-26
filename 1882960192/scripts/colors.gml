@@ -36,7 +36,7 @@ set_color_profile_slot_range( 7, 1, 16, 22 );
 // ALTERNATE COLORS
 set_num_palettes( 22 );
 
-// Snow
+// ROACCO Blue
 set_color_profile_slot( 1, 0, 51, 51, 255 ); //Cap
 set_color_profile_slot( 1, 1, 51, 51, 255 ); //Shirt
 set_color_profile_slot( 1, 2, 190, 190, 255 ); //Pants
@@ -46,54 +46,54 @@ set_color_profile_slot( 1, 5, 53, 24, 10 ); //Hair
 set_color_profile_slot( 1, 6, 2, 2, 150 ); //Shoes / Wand
 set_color_profile_slot( 1, 7, 190, 190, 255 ); //Shoes / Wand 2
 
-// Orange(y)
-set_color_profile_slot( 2, 0, 255, 90, 0 ); //Cap
-set_color_profile_slot( 2, 1, 102, 46, 0 ); //Shirt
-set_color_profile_slot( 2, 2, 255, 140, 0 ); //Pants
-set_color_profile_slot( 2, 3, 255, 139, 77 ); //Skin
-set_color_profile_slot( 2, 4, 27, 30, 125 ); //Gloves / Scarf
-set_color_profile_slot( 2, 5, 105, 5, 0 ); //Hair
-set_color_profile_slot( 2, 6, 204, 0, 0 ); //Shoes / Wand
-set_color_profile_slot( 2, 7, 255, 102, 0 ); //Shoes / Wand 2
+// ROACCO Red
+set_color_profile_slot( 2, 0, 134, 39, 230 ); //Cap
+set_color_profile_slot( 2, 1, 92, 19, 112 ); //Shirt
+set_color_profile_slot( 2, 2, 134, 39, 230 ); //Pants
+set_color_profile_slot( 2, 3, 230, 110, 99 ); //Skin
+set_color_profile_slot( 2, 4, 143, 0, 28 ); //Gloves / Scarf
+set_color_profile_slot( 2, 5, 66, 22, 22 ); //Hair
+set_color_profile_slot( 2, 6, 135, 0, 13 ); //Shoes / Wand
+set_color_profile_slot( 2, 7, 255, 5, 84 ); //Shoes / Wand 2
 
-// Cyan(y)
-set_color_profile_slot( 3, 0, 0, 165, 255 ); //Cap
-set_color_profile_slot( 3, 1, 0, 64, 62 ); //Shirt
-set_color_profile_slot( 3, 2, 36, 255, 255 ); //Pants
+// ROACCO Green
+set_color_profile_slot( 3, 0, 34, 222, 255 ); //Cap
+set_color_profile_slot( 3, 1, 0, 88, 105 ); //Shirt
+set_color_profile_slot( 3, 2, 34, 222, 255 ); //Pants
 set_color_profile_slot( 3, 3, 255, 189, 84 ); //Skin
 set_color_profile_slot( 3, 4, 10, 90, 22 ); //Gloves / Scarf
 set_color_profile_slot( 3, 5, 33, 41, 18 ); //Hair
-set_color_profile_slot( 3, 6, 26, 117, 143 ); //Shoes / Wand
-set_color_profile_slot( 3, 7, 181, 255, 248 ); //Shoes / Wand 2
+set_color_profile_slot( 3, 6, 25, 140, 127 ); //Shoes / Wand
+set_color_profile_slot( 3, 7, 74, 255, 137 ); //Shoes / Wand 2
 
-// Crispy
-set_color_profile_slot( 4, 0, 255, 162, 0 ); //Cap
-set_color_profile_slot( 4, 1, 0, 103, 102 ); //Shirt
-set_color_profile_slot( 4, 2, 161, 83, 0 ); //Pants
-set_color_profile_slot( 4, 3, 230, 103, 40 ); //Skin
-set_color_profile_slot( 4, 4, 17, 42, 79 ); //Gloves / Scarf
-set_color_profile_slot( 4, 5, 38, 24, 14 ); //Hair
-set_color_profile_slot( 4, 6, 92, 54, 29 ); //Shoes / Wand
-set_color_profile_slot( 4, 7, 168, 149, 142 ); //Shoes / Wand 2
+// ROACCO Black
+set_color_profile_slot( 4, 0, 58, 75, 125 ); //Cap
+set_color_profile_slot( 4, 1, 42, 51, 69 ); //Shirt
+set_color_profile_slot( 4, 2, 60, 76, 128 ); //Pants
+set_color_profile_slot( 4, 3, 230, 165, 133 ); //Skin
+set_color_profile_slot( 4, 4, 162, 167, 171 ); //Gloves / Scarf
+set_color_profile_slot( 4, 5, 51, 42, 36 ); //Hair
+set_color_profile_slot( 4, 6, 94, 90, 89 ); //Shoes / Wand
+set_color_profile_slot( 4, 7, 221, 228, 235 ); //Shoes / Wand 2
 
-// Purple(y)
-set_color_profile_slot( 5, 0, 163, 39, 230 ); //Cap
-set_color_profile_slot( 5, 1, 79, 19, 112 ); //Shirt
-set_color_profile_slot( 5, 2, 163, 39, 230 ); //Pants
-set_color_profile_slot( 5, 3, 255, 112, 99 ); //Skin
-set_color_profile_slot( 5, 4, 39, 24, 84 ); //Gloves / Scarf
-set_color_profile_slot( 5, 5, 64, 26, 41 ); //Hair
-set_color_profile_slot( 5, 6, 72, 0, 227 ); //Shoes / Wand
-set_color_profile_slot( 5, 7, 171, 128, 255 ); //Shoes / Wand 2
+// ROACCO Pink
+set_color_profile_slot( 5, 0, 157, 157, 255 ); //Cap
+set_color_profile_slot( 5, 1, 95, 95, 158 ); //Shirt
+set_color_profile_slot( 5, 2, 157, 157, 255 ); //Pants
+set_color_profile_slot( 5, 3, 255, 161, 186 ); //Skin
+set_color_profile_slot( 5, 4, 153, 30, 151 ); //Gloves / Scarf
+set_color_profile_slot( 5, 5, 179, 32, 78 ); //Hair
+set_color_profile_slot( 5, 6, 63, 43, 150 ); //Shoes / Wand
+set_color_profile_slot( 5, 7, 255, 117, 244 ); //Shoes / Wand 2
 
 // Matrix
-set_color_profile_slot( 6, 0, 34, 33, 42 ); //Cap
+set_color_profile_slot( 6, 0, 52, 50, 64 ); //Cap
 set_color_profile_slot( 6, 1, 124, 111, 90 ); //Shirt
-set_color_profile_slot( 6, 2, 34, 33, 42 ); //Pants
+set_color_profile_slot( 6, 2, 52, 50, 64 ); //Pants
 set_color_profile_slot( 6, 3, 200, 155, 89 ); //Skin
 set_color_profile_slot( 6, 4, 33, 33, 53 ); //Gloves / Scarf
 set_color_profile_slot( 6, 5, 28, 24, 21 ); //Hair
-set_color_profile_slot( 6, 6, 27, 26, 24 ); //Shoes / Wand
+set_color_profile_slot( 6, 6, 60, 59, 64 ); //Shoes / Wand
 set_color_profile_slot( 6, 7, 124, 111, 90 ); //Shoes / Wand 2
 
 // BLM
@@ -146,15 +146,15 @@ set_color_profile_slot( 11, 5, 87, 33, 10 ); //Hair
 set_color_profile_slot( 11, 6, 82, 40, 0 ); //Shoes / Wand
 set_color_profile_slot( 11, 7, 255, 168, 61 ); //Shoes / Wand 2
 
-// Pink(y)
-set_color_profile_slot( 12, 0, 240, 74, 231 ); //Cap
-set_color_profile_slot( 12, 1, 166, 0, 64 ); //Shirt
-set_color_profile_slot( 12, 2, 255, 66, 179 ); //Pants
-set_color_profile_slot( 12, 3, 255, 191, 163 ); //Skin
-set_color_profile_slot( 12, 4, 232, 111, 190 ); //Gloves / Scarf
-set_color_profile_slot( 12, 5, 230, 178, 41 ); //Hair
-set_color_profile_slot( 12, 6, 212, 0, 64 ); //Shoes / Wand
-set_color_profile_slot( 12, 7, 255, 149, 0 ); //Shoes / Wand 2
+// Tripp
+set_color_profile_slot( 12, 0, 255, 215, 5 ); //Cap
+set_color_profile_slot( 12, 1, 255, 215, 5 ); //Shirt
+set_color_profile_slot( 12, 2, 66, 61, 49 ); //Pants
+set_color_profile_slot( 12, 3, 168, 91, 51 ); //Skin
+set_color_profile_slot( 12, 4, 103, 103, 94 ); //Gloves / Scarf
+set_color_profile_slot( 12, 5, 71, 32, 26 ); //Hair
+set_color_profile_slot( 12, 6, 10, 139, 10 ); //Shoes / Wand
+set_color_profile_slot( 12, 7, 0, 80, 254 ); //Shoes / Wand 2
 
 // Inverted Colors
 set_color_profile_slot( 13, 0, 16, 12, 88 ); //Cap

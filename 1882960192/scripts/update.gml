@@ -104,6 +104,12 @@ if (codec_playing) {
 							} else if (speaker == 4) { //Troops
 								sfx = sound_get("dialogue-tro");
 								sfx_pitch = 0.95 + (random_func(1, 10, false) / 100)
+							} else if (speaker == 5) { //Fowle
+								sfx = sound_get("dialogue-fwl");
+								sfx_pitch = 0.95 + (random_func(1, 10, false) / 100)
+							} else if (speaker == 6) { //Tripp
+								sfx = sound_get("dialogue-tri");
+								sfx_pitch = 0.95 + (random_func(1, 10, false) / 100)
 							}
 							
 							sound_stop(sfx);

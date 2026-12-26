@@ -39,17 +39,23 @@ if (get_player_color( player ) == 3) {
 }
 
 if (get_player_color( player ) == 4) {
-	set_character_color_shading(4, 2);
+	set_character_color_shading(0, 0.7); //cap
+	set_character_color_shading(1, 0.7); //shirt
+	set_character_color_shading(2, 0.7); //pants
+	set_character_color_shading(4, 4); //gloves / scarf
+	set_character_color_shading(6, 0.6); //shoes / wand1
 }
 
 if (get_player_color( player ) == 5) {
-	set_character_color_shading(4, 1.3);
+	set_character_color_shading(4, 2);
+	set_character_color_shading(5, 5); //hair
+	set_character_color_shading(6, 0.6); //shoes / wand1
 }
 
 if (get_player_color( player ) == 6) {
-	set_character_color_shading(0, .5);
+	set_character_color_shading(0, .3);
 	set_character_color_shading(1, 1.5);
-	set_character_color_shading(2, .5);
+	set_character_color_shading(2, .3);
 	set_character_color_shading(4, 1.3);
 	set_character_color_shading(6, .5);
 }
@@ -81,11 +87,11 @@ if (get_player_color( player ) == 11) {
 
 if (get_player_color( player ) == 12) {
 	set_character_color_shading(0, 1.3); //cap
-	set_character_color_shading(1, 1.6); //shirt
-	set_character_color_shading(2, 1.3); //pants
-	set_character_color_shading(3, 1.2); //skin
-	set_character_color_shading(4, 4); //gloves / scarf
-	set_character_color_shading(5, 4); //hair
+	set_character_color_shading(1, 3); //shirt
+	set_character_color_shading(2, 0.4); //pants
+	set_character_color_shading(3, .8); //skin
+	set_character_color_shading(4, 2); //gloves / scarf
+	set_character_color_shading(5, 1.5); //hair
 	set_character_color_shading(6, 1.6); //shoes / wand1
 	set_character_color_shading(7, 1.5); //shoes / wand2
 }

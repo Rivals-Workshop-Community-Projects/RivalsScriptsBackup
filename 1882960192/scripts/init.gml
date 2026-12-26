@@ -209,5 +209,7 @@ speaker_config = [
     ["codec_cinna",  "dialogue-cin", 0.95, 10], // 1 = Cinna
     ["codec_bbot",   "dialogue-bot", 1.00,  0], // 2 = BBot (0 variance = monotone)
     ["codec_mozza",  "dialogue-moz", 1.05, 10], // 3 = Mozza
-    ["codec_troops", "dialogue-tro", 0.85, 15] // 4 = Troops (Lower pitch, high variance)
+    ["codec_troops", "dialogue-tro", 0.85, 15], // 4 = Troops (Lower pitch, high variance)
+    ["codec_fowle",  "dialogue-fwl", 0.95, 10], // 5 = Fowle
+    ["codec_tripp",  "dialogue-tri", 0.95, 15] // 6 = Tripp
 ];

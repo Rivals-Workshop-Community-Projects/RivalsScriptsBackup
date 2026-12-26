@@ -94,7 +94,7 @@ if (!azure_handled_victory_quote)
             quote = "You weren't half bad, sis. Maybe next time you'll get it.";
             break;
         case "2089998666": // Big Yoshi
-            quote = "...Huh? What do you mean that thing you've been eating is a cookie, not a flower?";
+            quote = "...Huh? That thing you threw at me and ate is a cookie? I thought it was a flower.";
             break;
         case "3380391964": // Troops
         case "1932503649": // Troops (Legacy)
@@ -148,7 +148,7 @@ if (!azure_handled_victory_quote)
            break;
 
         case "2546990424": // Maverick
-            quote = "Um gorilão azul? Nada mal... Esse mundo tem cada criatura."
+            quote = "Um gorilão azul? Esse mundo tem cada criatura."
             break;
             
         case "2229832619": // N/A 
@@ -160,7 +160,7 @@ if (!azure_handled_victory_quote)
             break;
 
         case "1996010699": // Suitcase
-            quote = "...Sure, I guess I just fought a suitcase. Why not?"
+            quote = "I guess I just fought a suitcase and won. What would my ancestors think of this?"
             break;
             
         case "2871136791": // Lode & Puul
@@ -176,7 +176,7 @@ if (!azure_handled_victory_quote)
             break;
             
         case "2561479115": // Rokesha
-            quote = "Wait, are you a human from this wor... Huh? Arrest warrant? Yeah, no chance."; 
+            quote = "Wait, this world got humans? ...Huh? Arrest warrant? Yeah, no chance."; 
             break;
             
         case "2871608790": //Azi & Mr. Baggy
@@ -200,7 +200,7 @@ if (!azure_handled_victory_quote)
             break;
         
         case "3120902361": //Desperado
-            quote = "H-hey, point that thing elsewhere! You've got no bone to pick with me, OK?";
+            quote = "Hey, point that thing elsewhere! You've got no bone to pick with me, OK?";
             break;
         
         case "3137450762": //La Reina
@@ -212,7 +212,7 @@ if (!azure_handled_victory_quote)
             break;
         
         case "2904498757": //Peppino
-            quote = "Man, everything about you just SCREAMS pizza box mascot. ...and, uh, you look unwell.";
+            quote = "Man, everything about you just SCREAMS pizza box mascot. ...Uh, by the way, you look unwell.";
             break;
         
         case "2605468032": //Gawr Gura
@@ -224,15 +224,15 @@ if (!azure_handled_victory_quote)
             break;
         
         case "2490060793": //Barr
-            quote = "Can't say I ever thought of fighting with a thermometer. ...What? That's not one?";
+            quote = "Can't say I ever thought of fighting with a thermometer. ...What? That's not what it is?";
             break;
         
         case "3284331017": //Nacht
-            quote = "That sword lets you move around like that? I wouldn't mind borrowing it for my Multi-Rod... hehe.";
+            quote = "That sword lets you move around like that? You wouldn't happen to be bothered if I scanned it for my Multi-Rod... right?";
             break;
         
         case "2456124960": //Nate
-            quote = "You walk funny, but that crystal magic looked kinda cool... I'm kind of jealous.";
+            quote = "You walk funny, but that crystal magic looked kinda cool... I'm kinda jealous.";
             break;
         
         case "3118007135": //Wren
@@ -240,7 +240,7 @@ if (!azure_handled_victory_quote)
             break;
         
         case "3306584099": //Tomoko
-            quote = "For someone with such cool powers, you don't seem very n-ice, do you?";
+            quote = "For someone with such cool powers, you don't seem very n-ice.";
             break;
         
         case "2064167290": //Hana
@@ -256,7 +256,7 @@ if (!azure_handled_victory_quote)
             break;
         
         case "2652644223": //Future Ducky
-            quote = "Time travelers, otherworldly interlopers... This place has got it all, huh?";
+            quote = "Time travelers, otherworldly interlopers... This place really has got it all.";
             break;
         
         case "2167624888": //Lyca
@@ -268,11 +268,11 @@ if (!azure_handled_victory_quote)
             break;
         
         case "3309240911": //Putrolce
-            quote = "...Hã? O quê que tu falou? Eu não sei espanhol. (Que guria esfomeada, essa...)";
+            quote = "...Hã? O que é que tu falou? Eu não sei espanhol. (Que guria esfomeada, essa...)";
             break;
             
 		case "1917856427": // Liz
-			quote = "...Hã? O quê que tu falou? Eu não sei espanhol. (Que guria musical, essa...)";
+			quote = "...Hã? O que é que tu falou? Eu não sei espanhol. (Que guria musical, essa...)";
 			break;
         
         case "3118659566": //Yono
@@ -285,7 +285,7 @@ if (!azure_handled_victory_quote)
         
         case "3307937190": //Pastelle
         case "2843521167":
-            quote = "You're a colorful one, huh. I guess that makes us polar opposites of sorts.";
+            quote = "You're sure a colorful one. I guess that kinda makes us polar opposites of sorts.";
             break;
         
         case "2820380997": //Roekoko
@@ -293,7 +293,7 @@ if (!azure_handled_victory_quote)
             break;
         
         case "3311683657": //Luna
-            quote = "These bubbles of yours make for a pretty cool fireworks show. Or bubbleworks.";
+            quote = "These bubbles of yours make for a pretty cool fireworks show. Or would it be bubbleworks?";
             break;
         
         case "3139869895": //Arcuin
@@ -317,11 +317,11 @@ if (!azure_handled_victory_quote)
             break;
         
         case "2108895293": //Lumina
-            quote = "You're a pretty skilled little girl. I think my sister would enjoy to meet you.";
+            quote = "You're a pretty skilled little girl. My sister would very much enjoy to meet you.";
             break;
         
         case "2241098230": //Rykenburn
-            quote = "Would it kill you to both keep your hands off AND not smoke around people? Geez...";
+            quote = "Would it kill you to both keep your hands off AND not smoke around people? Geez.";
             break;
         
         case "2997493298": //Truck-Kun
@@ -350,12 +350,12 @@ if (!azure_handled_victory_quote)
            break;
 		
         case "2605377553": //Mal
-            quote = "Blah, my stomach feels turned inside out. Try wearing a mask next time, miss.";
+            quote = "Bleh, my stomach feels turned inside out... Try wearing a mask next time, miss.";
             break;
             
         case "2626409326": // Yuuto
         case "2105839293":
-            quote = "Did you send a METEOR hurling at me? What the heck is this magic?"
+            quote = "...Did you send a METEOR hurling at me?"
             break;
             
         case "2867341866": // Aur
@@ -384,7 +384,7 @@ if (!azure_handled_victory_quote)
            quote = "I've always wanted to try riding a mech... I should ask BBot about it someday.";
            break;
         case CH_POMME:
-           quote = "Where can I get a ticket to your next show? ...Asking for a friend."; 
+           quote = "Where can I get a ticket to your next show? ...Asking for my sister."; 
            break;
 
         case CH_ORCANE:
@@ -404,7 +404,7 @@ if (!azure_handled_victory_quote)
            quote = "This guy's rocks make me want to hit them with a pickax... if I had one."; 
            break;
         case CH_MAYPUL:
-           quote = "...I still have no clue what you are even supposed to be."; 
+           quote = "...I still have no clue what animal you are even supposed to be."; 
            break;
         case CH_SYLVANOS:
            quote = "Easy there, doggie... Uh, fetch this bom-- I mean, ball!"; 

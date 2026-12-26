@@ -17,6 +17,8 @@ if (codec_playing) {
             case 2: draw_sprite(sprite_get("codec_bbot"),  portrait, temp_x + 54, temp_y + 38); break;
             case 3: draw_sprite(sprite_get("codec_mozza"),  portrait, temp_x + 54, temp_y + 38); break;
             case 4: draw_sprite(sprite_get("codec_troops"),  portrait, temp_x + 54, temp_y + 38); break;
+            case 5: draw_sprite(sprite_get("codec_fowle"),  portrait, temp_x + 54, temp_y + 38); break;
+            case 6: draw_sprite(sprite_get("codec_tripp"),  portrait, temp_x + 54, temp_y + 38); break;
         }
 
 		// le typewriter
