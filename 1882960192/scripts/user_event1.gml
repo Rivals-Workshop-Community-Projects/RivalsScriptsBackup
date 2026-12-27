@@ -3,13 +3,32 @@
 var opp_url = codec_target.url;
 // Speaker IDs: 0 = Azure, 1 = Cinna, 2 = BlueyBot, 3 = Mozza, 4 = Troops, 5 = Fowle, 6 = Tripp
 
+/*
+EXPRESSION NUMBER GUIDE:
+Azure: 	0 = Neutral; 1 = Thoughtful; 2 = Shrugging smugly; 3 = Crossed arms skeptically; 4 = Furrowed brows, could be mad/determined/ready; 5 = Confident pumping fist;
+		6 = Arms behind head with closed eyes, unconcerned; 7 = Shocked look; 8 = Slouched, sweat drop, tired; 9 = Also slouched, but with a small smile.
+		
+Cinna:	0 = Neutral; 1 = Thoughtful; 2 = Winking cheerfully; 3 = Pointing while smiling; 4 = Pumped fists, could be mad/determined/ready; 5 = "Silly me!"; 6 = Excited;
+		7 = Slouched, disappointed; 8 = Leaning back, "damage".
+		
+BBot:	0 = Neutral; 1 = Happy; 2 = Skeptical; 3 = Mad; 4 = Turned off.
+
+Fowle:	0 = Neutral; 1 = Thoughtful; 2 = Happy/explaining; 3 = Lowered head with closed eyes; 4 = Unsure, sweat drop.
+
+Tripp:	0 = Neutral; 1 = Excited/happy; 2 = Surprised; 3 = Thoughtful; 4 = Crossed arms with a serious face; 5 = Determined/mad.
+
+Troops: 0 = Neutral; 1 = Happy; 2 = Surprised; 3 = Slouched, sad/disappointed; 4 = Determined; 5 = Hiding inside shell.
+
+Mozza:	0 = Neutral; 1 = Surprised.
+*/
+
 var AZU = 0; var CIN = 1; var BOT = 2; var MOZ = 3; var TRO = 4; var FWL = 5; var TRI = 6;
 
 // mirror match
-if (opp_url == url) {
+if (opp_url == url) {	//Guide: [Speaker ID, expression number, "Insert text here"] | are line-breaks. Sometimes there are long spaces to evoke beats.
     codec_dialogue = [
 			[AZU, 7, "What in the world... |Is that me?"],
-			[CIN, 0, "Wow, he looks scarily |identical to you, Azu."],
+			[CIN, 4, "Whoa. He looks, like, |IDENTICAL to you, Azu."],
 			[TRI, 3, "Maybe it's a hologram?"],
 			[FWL, 0, "Definitely not.   |He's too life-like to |resemble a hologram."],
 			[FWL, 1, "He also seems to have a |Multi-Rod of his own."],
@@ -24,7 +43,8 @@ if (opp_url == url) {
 			[AZU, 8, "(...Oh no, she's actually |considering it...)"],
 			[FWL, 1, "In any case, you should |be aware of your own |tricks, Azure."],
 			[TRI, 1, "Yeah! Don't let this |impostor get you!"],
-			[AZU, 0, "Copy that."],
+			[CIN, 2, "And if you let him beat you |up, I'LL do it for you!"],
+			[AZU, 0, "...Copy that."],
     ];
 } else
     // Big switch for everyone else
@@ -69,8 +89,8 @@ switch (opp_url) {
             [FWL, 0, "Orcane's, uh, an odd |creature. He hangs out at |the Water Town."],
 			[FWL, 2, "He's popular with the locals. |Not so much with the Water |Trading Company, though."],
 			[FWL, 2, "The company underpays its |workers, so Orcane robs |them to give to the people."],
-			[AZU, 2, "Aw. |I think I can like him."],
-			[CIN, 2, "I like him already. |He's cute!"],
+			[AZU, 2, "Aw. |I'm already a big fan |of him now."],
+			[CIN, 2, "I liked him already. |He's cute!"],
             [FWL, 1, "He's quite the trickster in |combat, though."],
 			[FWL, 0, "Watch out for the puddles |he leaves behind. He can do |all kinds of things with it."],
             [AZU, 0, "Like...?"],
@@ -108,14 +128,14 @@ switch (opp_url) {
         codec_dialogue = [
             [BOT, 0, "kragg"],
             [AZU, 0, "That's a huge beetle."],
-            [CIN, 4, "It's a beetle?!      |I thought it was a |sentient boulder..."],
+            [CIN, 4, "It's a beetle?!      |I thought it was a |living boulder..."],
             [BOT, 0, "kragg"],
             [AZU, 0, "What's the deal with |Craig?"],
             [BOT, 0, "kragg         |                   | he protects the rock wall"],
             [BOT, 0, "he picks up boulders |with relative ease"],
             [BOT, 0, "makes chucking rocks |seem such a breeze"],
 			[FWL, 4, "...Yeah, that about sums it |up."],
-            [CIN, 1, "...I didn't know you |were a poet, BBot."],
+            [TRI, 3, "I didn't know you |were a poet, BBot."],
             [AZU, 3, "He isn't."],
             [BOT, 0, "kragg"],
         ];
@@ -127,19 +147,19 @@ switch (opp_url) {
             [FWL, 1, "Looks like you're fighting |Forsburn today."],
             [CIN, 1, "Burn... Hey, isn't that |lion from before also |named Somethingburn?"],
             [FWL, 2, "Indeed.    |As a matter of fact, |they are brothers."],
-			[TRI, 2, "Eh?! |He doesn't look like a lion, |though..."],
+			[TRI, 2, "Eh? |He doesn't look like a lion, |though."],
 			[FWL, 0, "Forsburn served to the |Firelands as a spy, until |their father was killed."],
             [FWL, 3, "Fors was framed for it, as |they found a dagger similar |to the one he wields."],
 			[CIN, 7, "That's horrible..."],
 			[FWL, 0, "Sadly, Zetter didn't listen, |and Fors ran away, finding |refuge in the Smoke Clan."],
-            [TRI, 4, "Dang.|Can't say I blame him for |disappearing."],
+            [TRI, 4, "That's rough... |Can't say I blame him for |disappearing."],
             [AZU, 6, "...Hope he and Zetter get|themselves sorted out |eventually, though."],			
             [CIN, 2, "Yeah! Siblings are stronger|when they're together!|Right, Azu?"],
             [AZU, 8, "...Something like that, yeah."],
 			[TRI, 1, "Yeah! |Fowle and I are |unstoppable!"],
 			[FWL, 2, "Hehe. We are, aren't we?"],
 			[FWL, 0, "Anyway, Fors's time in the |Smoke Clan taught him many |devious tricks."],
-			[FWL, 0, "The smoke he puts out can |hide himself from view, and |he can use it to create clones."],
+			[FWL, 0, "The smoke he puts out can |hide himself from view, and |be used to create clones."],
 			[BOT, 0, "my own clone! |  now neither of us will be"],
 			[BOT, 4, "         |        |         |"], //he got turned off
 			[FWL, 0, "...ANYWAY, he can also inhale |the smoke to let out a |wide, powerful explosion."],
@@ -284,12 +304,14 @@ switch (opp_url) {
             [FWL, 0, "Sylvanos dwells and |dominates the floor of the |Aetherian Forest."],
 			[FWL, 0, "Since the floor is dangerous, |the forest dwellers live in |the treetops instead,"],
             [FWL, 0, "and the Wall Runners built |the Rock Wall to contain him |from expanding the forest."],
-            [CIN, 7, "Not even the Earth people |like him either? |That must suck."],
+            [TRI, 4, "Not even the Earth people |like him either? |That must suck."],
             [FWL, 2, "You saw it earlier, but |wherever Sylvanos walks, |grass grows beneath him."],
             [AZU, 1, "Huh..."],
             [FWL, 0, "When he's on that grass, he |can burrow underground to |ambush foes from below."],
 			[FWL, 1, "He can also howl to make |the grass attack anyone |and anything above it."],
             [BOT, 0, "touch grassn't"],
+			[TRI, 3, "You might need to fly for |this. Wanna borrow my wing |pack, Azu?"],
+			[AZU, 6, "Nah.    |Thank you, though."],
             [CIN, 2, "Hmm... Maybe he'd calm down |if we threw him a treat! |Like... a bone-shaped log!"],
             [AZU, 3, "...I think he'd just lob |it back at us with |double the force."]
         ];
@@ -336,7 +358,7 @@ switch (opp_url) {
             [AZU, 2, "...Just take a look at all the |bajillion of other random |stuff he's pulling out."],
 			[CIN, 7, "Fair..."],
 			[CIN, 0, "Still, |there's one place |you can't find him in."],
-            [BOT, 2, "where"],
+            [TRI, 3, "...Where?"],
 			[CIN, 2, "... |Our own game, of course!"],
             [AZU, 8, "...Can't be in something that |doesn't exist.                      |*sob*"],
             [FWL, 3, "We'll get there when |we get there, Azu."]
@@ -379,7 +401,7 @@ switch (opp_url) {
 			[CIN, 7, "Sweat... spirits?"],
 			[FWL, 0, "Indeed. Hodan is attuned to |Water, and can combine it |with Fire to create sweat."],
 			[TRI, 4, "I see. He can overheat |himself to vaporize |his sweat..."],
-			[TRI, 0, "...And then he uses Air to |maintain the spirits."],
+			[TRI, 0, "...And then he uses Air to |maintain the spirits!"],
 			[FWL, 2, "Seems to be it. The spirits |can power-up his attacks |when he's next to them."],
 			[FWL, 0, "He can also seemingly |combine Water with Earth |to control mud."],
             [FWL, 3, "His towel is a weapon too. |He can grab you with it, |and--"],
@@ -473,7 +495,7 @@ switch (opp_url) {
 			[CIN, 7, "O-of course I don't... |I'd never--"],
 			[CIN, 8, "WAIT. You scamp, you're|trying to make me forfeit|the match, aren't you?!"],
 			[AZU, 9, "......."],																			// holding back laughter
-			[CIN, 4, "Well... if we ARE fighting,|don't expect me to go easy|just 'cause we're siblings."],
+			[CIN, 4, "Well, if we'll do this, don't |expect me to go easy just |'cause you're my big bro."],
 			[AZU, 2, "Wouldn't dream of it. You do|have your own style with|the Multi-Rod, after all."],
 			[AZU, 1, "...Still impressive that |Fowle managed to make an|exact copy of the original."],
 			[CIN, 3, "Yeah... He's a real smart |dude, isn't he?"],
@@ -482,6 +504,7 @@ switch (opp_url) {
 			[AZU, 9, "...Pfft."],
 			[CIN, 4, "I HEARD THAT."],
 			[BOT, 2, "i too am in this|conversation"],
+			[TRI, 0, "Yo, what'd I miss?"],
 		];
 	break;
 
@@ -525,7 +548,7 @@ switch (opp_url) {
             [FWL, 3, "Well, he CAN do that. And |you'll have to beware of |that too."],
             [FWL, 0, "When Big Yoshi eats cookies, |he'll gain a sugar rush that |makes him much faster."],
             [FWL, 0, "It'll also somehow make |him lighter, though, which |may work out for you."],
-            [TRI, 3, "Eating cookies makes him |lighter? That sounds totally |backwards..."],
+            [TRI, 3, "Eating cookies makes him |lighter? That sounds totally |backwards."],
             [FWL, 3, "The world of Mario is a |strange one. Don't you |worry about it."],
             [AZU, 6, "...Okay, I'll just ensure |he enters a diet, then."],
         ];
@@ -622,17 +645,17 @@ switch (opp_url) {
             [CIN, 4, "It looks good on him.|Maybe it'd look better on|you than the scarf, Azu!"],
             [AZU, 3, "Will you stop making |fun of my scarf?"],
             [CIN, 5, "Kidding~"],
-			[FWL, 4, "This is weird one. |You're facing off against |Miles Edgeworth."],
-            [AZU, 8, "What's weird about it?"],
-			[FWL, 3, "Well, he's not exactly known |to be fighter. Not in the |traditional sense, anyway."],
+			[FWL, 4, "This is a weird one. |You're facing off against |Miles Edgeworth."],
+            [AZU, 1, "What's weird about it?"],
+			[FWL, 3, "Well, he's not exactly known |to be a fighter. Not in the |traditional sense, anyway."],
 			[FWL, 0, "His real battles are in the |court of law. He's a |quite famous prosecutor."],
-			[CIN, 1, "He's kind of |handsome..."],
-			[FWL, 0, "He used to be infamous, but |thanks to a friend, |he's better nowadays."],
-            [AZU, 0, "So, what's Edgeworth gonna |do in a fight?"],
+			[CIN, 1, "He's kind of |handsome."],
+			[FWL, 0, "He used to be... infamous, |but thanks to a friend, he's |better about it nowadays."],
+            [AZU, 0, "So, what's Mr. Fancy Suit |gonna do in a fight?"],
 			[FWL, 0, "In this world, he's able to |physically manifest his logic |as traps he can place."],
 			[TRI, 3, "So that's what those weird |flying cards are..."],
 			[FWL, 1, "He can then 'connect the |dots' and detonate |them with an 'Eureka!'"],
-			[FWL, 0, "If you're hit by that, |he can then blow you |away with an 'Objection!'"],
+			[FWL, 2, "If you're hit by that, |he can then blow you |away with an 'Objection!'"],
 			[TRI, 4, "...This is making my |head hurt."],
             [AZU, 6, "He is literally wielding logic |and deductive reasoning.|It's weird, but kinda cool."],
             [CIN, 2, "You think he'd help if we |got in trouble with |the law?"],
@@ -652,15 +675,15 @@ switch (opp_url) {
 			[TRI, 1, "Oh, let's call her |Ms. Game & Watch!"],
 			[CIN, 0, "Shouldn't it be Mrs.?"],
 			[AZU, 0, "We don't know if |she's married."],
-			[TRI, 2, "She's got a lot of tools. |Look, she has a|hammer like you guys!"],
-			[AZU, 1, "And a hockey stick. And |a giant crab. ...Where is she|keeping all that?"],
-			[CIN, 1, "Maybe she has her own|Multi-Rod?"],
+			[TRI, 2, "She's got a lot of tools. |Look, she has a |hammer like you guys!"],
+			[AZU, 1, "And a hockey stick. And |a giant crab. ...Where is she |keeping all that?"],
+			[CIN, 1, "Maybe she has her own |Multi-Rod?"],
 			[AZU, 3, "...Definitely not."],
 			[FWL, 3, "She seems to have a couple |of the same tools as Mr., |but they may be different."],
 			[FWL, 3, "Her version of 'Judge' |has to be timed instead of |getting a random number."],
-			[FWL, 2, "She's also flat like him, |which probably means she's |just as easy to launch."],
-			[CIN, 0, "But hey, if she's so flat,|then how can we seeing|her from the front?"],
-			[AZU, 7, "I don't think we're|ready for the answer|to that..."]
+			[FWL, 2, "She's also flat like him, |which probably means she's |just as easy to blow away."],
+			[CIN, 0, "But hey, if she's so flat,|then how can we see her |from the front?"],
+			[AZU, 7, "I don't think we're |ready for the answer|to that..."]
         ];
     break;
 	
@@ -691,14 +714,14 @@ switch (opp_url) {
 				[BOT, 0, "scanning... |kirby confirmed. |threat level: infinite"],
 				[AZU, 2, "You gotta respect him, |though. His Copy Abilities |are pretty impressive."],
 				[AZU, 5, "They're kinda like our |Multi-Rod Modes, except he |does it all naturally."],
-				[CIN, 1, "Wait. Doesn't he get|those powers by|eating people?"],
+				[CIN, 1, "Wait. Doesn't he get |those powers by|eating people?"],
 				[AZU, 0, "Yeah. Like how we scan |stuff to add them to our |Multi-Rod."],
-				[TRI, 2, "So if he ate me, would he |copy my flow?! Maybe |get my cap?!"],
+				[TRI, 2, "So if he ate me, would he |copy my flow? Maybe |get my cap?"],
 				[FWL, 3, "I'd prefer if we didn't |test that."],
-				[CIN, 4, "Woah... We're like, Kirbies...|but human and boring|and uncute."],
+				[CIN, 4, "Woah... We're like, Kirbies... |but human and boring|and uncute."],
 				[TRI, 3, "Or the Multi-Rod is a Kirby."],
 				[AZU, 1, "........"],
-				[AZU, 4, "(That's genius.|Why didn't I think of that?)"],
+				[AZU, 4, "(That's genius. |Why didn't I think of that?)"],
 			];
     break;
 	
@@ -706,23 +729,23 @@ switch (opp_url) {
         codec_dialogue = [
 				[CIN, 1, "Is that... |Sandbert's wife?"],
 				[AZU, 1, "I think so. Same, uh, |rectangular build."],
-				[CIN, 3, "She has a little ribbon|and lipstick, though."],
+				[CIN, 3, "She has a little ribbon |and lipstick, though."],
 				[BOT, 0, "ms. sandbert |real name: sandbetty"],
-				[CIN, 1, "Would that make her...|the matriarch of Workshop?"],
-				[AZU, 3, "I don't think so. She was|likely made from her husband|like the rest of us."],
+				[CIN, 1, "Would that make her... |the matriarch of Workshop?"],
+				[AZU, 3, "I don't think so. She was |likely made from her husband|like the rest of us."],
 				[CIN, 1, "Hmm. |So what's her deal? |Can she fight?"],
 				[BOT, 0, "she eats cobblestone"],
 				[AZU, 3, "What."],
 				[BOT, 0, "she acquired mythical |artifacts while sandbert |fought for his life"],
 				[BOT, 2, "they gave her|extreme power. |unspecified type"],
-				[AZU, 3, "...Consider my pants brown|for this information."],
+				[AZU, 3, "...Consider my pants brown |for this information."],
 				[BOT, 0, "she also knows various |things of interest"],
 				[CIN, 4, "Like what?"],
 				[BOT, 0, "your ip address."],
 				[AZU, 0, "........."],
 				[CIN, 0, "........."],
-				[BOT, 3, "jokes on her though.|i have hers too          |it's 3139883935"],
-				[AZU, 8, "Is doxing even a thing|for Workshop fighters...?"],
+				[BOT, 3, "jokes on her though. |i have hers too          |it's 3139883935"],
+				[AZU, 8, "Is doxing even a thing |for Workshop fighters...?"],
         ];
     break;	
 
