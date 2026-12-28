@@ -125,10 +125,8 @@ case AT_FSTRONG:
             }
         }
     }
-    else if (window >= 4 && has_hit_player) && !was_parried
-    {
-        can_jump = true;
-    }
+    //else if (window >= 4 && has_hit_player) && !was_parried { can_jump = true; }
+
 } break;
 //==============================================================
 case AT_DSTRONG:
@@ -140,8 +138,8 @@ case AT_DSTRONG:
         has_hit_player = false;
     }
 
-    if (has_hit_player && !was_parried) { can_jump = true; }
-    
+    //if (has_hit_player && !was_parried) { can_jump = true; }
+
     //dstrong spreads through ice
     if (noz_rune_flags.dstrong_spread && !hitpause
     && window ==  get_hitbox_value(AT_DSTRONG, 3, HG_WINDOW)
@@ -199,7 +197,7 @@ case AT_USTRONG:
             set_hitbox_value(AT_USTRONG, 2, HG_HEIGHT, 75);
         }
     }
-    else if (has_hit_player && !was_parried) { can_jump = true; }
+    //else if (has_hit_player && !was_parried) { can_jump = true; }
 } break;
 //==============================================================
 case AT_NAIR: 
@@ -514,7 +512,7 @@ case AT_FSPECIAL_2:
     }
     else if (window == 3)
     {
-        if (at_fspecial_missile_charge == noz_fspecial_misfire_frame) 
+        if (abs(at_fspecial_missile_charge - noz_fspecial_misfire_frame) <= 1)
         && (window_timer == 1)
         {
             //"misfire"!

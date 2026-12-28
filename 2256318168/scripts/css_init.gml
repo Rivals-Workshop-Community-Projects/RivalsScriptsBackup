@@ -5,7 +5,7 @@ set_UI(joke_explainer_mode);
 
 //Keep in sync with colors.gml!
 noz_alt_jokes = [
-    "", //prevent "Snow Halation" from showing up for a distratctingly short blip
+    "Snow Halation", //see css_draw; prevents this from showing up for distratctingly short blip
     "Beloved Tomboyish Girl",
     "Aishteru Banzai",
     "Renai Circulation",

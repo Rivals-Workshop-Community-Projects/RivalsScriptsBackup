@@ -156,6 +156,7 @@ set_hitbox_value(AT_DAIR, 6, HG_TECHABLE, 3);
 set_hitbox_value(AT_DAIR, 6, HG_SDI_MULTIPLIER, .8);
 set_hitbox_value(AT_DAIR, 6, HG_HITSTUN_MULTIPLIER, .8);
 
+//Finisher
 set_hitbox_value(AT_DAIR, 7, HG_HITBOX_TYPE, 1);
 set_hitbox_value(AT_DAIR, 7, HG_WINDOW, 2);
 set_hitbox_value(AT_DAIR, 7, HG_WINDOW_CREATION_FRAME, 12);

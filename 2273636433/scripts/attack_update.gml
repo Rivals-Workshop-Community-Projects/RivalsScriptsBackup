@@ -174,11 +174,18 @@ if(attack==AT_DSPECIAL){
 			window_timer=0;
 		}
 
-
 		//Height Logic 1
 		if(!was_parried){
 			if(special_pressed || special_down )&&(!hitpause) {
-				vsp-=1.5;	
+
+				if !free{
+					if state_timer >= 10{
+						vsp-=0.75;	
+					}
+				} else{
+					vsp-=1.5;	
+				}
+
 			}
 
 			if vsp > (1.5-has_rune("L") + down_down) {vsp = 1.5 + down_down}
@@ -245,7 +252,7 @@ if (attack == AT_FSTRONG|| attack == AT_DSTRONG || attack == AT_USTRONG) {
 
 
 if attack == AT_FSPECIAL {
-	move_cooldown[AT_FSPECIAL]=8;
+	move_cooldown[AT_FSPECIAL]=6;
 	if window ==2 {
 		if vsp > -5 {
 			if window_timer ==1 && free && cape == 0 {
@@ -261,6 +268,10 @@ if attack == AT_FSPECIAL {
 	}
 }
 
+
+if attack == AT_JAB {
+	move_cooldown[AT_JAB]=2;
+}
 //---------------------------------------------ACTUAL REFLECTOR LOGIC - THANKS ARCHY-----------------------------------------
 //------------------------------------------------------V6 UPDATE: 03/07-----------------------------------------
 

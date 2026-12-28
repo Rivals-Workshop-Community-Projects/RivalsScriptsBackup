@@ -18,7 +18,7 @@ walk_accel = 0.2;
 walk_turn_time = 6;
 initial_dash_time = 10;
 initial_dash_speed = 8;
-dash_speed = 7.5;
+dash_speed = 7.0;
 dash_turn_time = 10;
 dash_turn_accel = 1.5;
 dash_stop_time = 16;
@@ -218,7 +218,7 @@ noz_snowstack_increment = 2; //ticks of chill per tick spent in zone
 noz_frostzone_increment = noz_frostzone_timer_max; //ticks of empoweredness per tick spent in zone
 
 noz_freeze_grav = 0.1;
-noz_freeze_base_stun = 45;
+noz_freeze_base_stun = 40;
 noz_freeze_base_vsp = 5;
 noz_freeze_mult_vsp = 0.010;
 noz_freeze_max_hsp = 5;

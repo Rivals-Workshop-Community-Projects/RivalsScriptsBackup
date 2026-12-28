@@ -108,6 +108,7 @@ if attack == AT_NSPECIAL{
 			if abs(y - (player_id.y - 36))<52{
 				hsp = 0;
 				vsp = 0;
+				hit_flipper = 7;
 				length = hitbox_timer + 19;			//NiceNice
 				walls =1;
 				x = player_id.x + sin(hitbox_timer)*20 ;
@@ -248,6 +249,7 @@ if attack == AT_NSPECIAL{
 				hitbox_timer =0;
 				length = 240;
 				walls = 2;
+				hit_flipper = 0;
 				player_id.pilleffect=3;
 				pill_state =3;
 				C_knock += 1;

@@ -117,10 +117,10 @@ set_color_profile_slot( 9, 6, 176, 165, 12 ); //HeadBand
 set_color_profile_slot( 10, 0, 192, 187, 187 ); //Lab Coat
 set_color_profile_slot( 10, 1, 117, 114, 114 ); //Pants
 set_color_profile_slot( 10, 2, 28, 28, 28 ); //Hair / Shoes
-set_color_profile_slot( 10, 3, 217, 181, 69 ); //Gloves
+set_color_profile_slot( 10, 3, 184, 152, 55 ); //Gloves
 set_color_profile_slot( 10, 4, 208, 171, 152 ); //Skin
 set_color_profile_slot( 10, 5, 25, 62, 182 ); //Tie / Eyes
-set_color_profile_slot( 10, 6, 181, 151, 58 ); //HeadBand
+set_color_profile_slot( 10, 6, 184, 152, 55 ); //HeadBand
 
 // RED Medic
 set_color_profile_slot( 11, 0, 245, 220, 220 ); //Lab Coat
@@ -234,17 +234,17 @@ set_color_profile_slot( 22, 6, 255, 189, 0 ); //HeadBand
 set_color_profile_slot( 23, 0, 249, 234, 219 ); //Lab Coat
 set_color_profile_slot( 23, 1, 61, 61, 61 ); //Pants
 set_color_profile_slot( 23, 2, 28, 28, 28 ); //Hair / Shoes
-set_color_profile_slot( 23, 3, 204, 181, 31 ); //Gloves
-set_color_profile_slot( 23, 4, 138, 82, 32 ); //Skin
-set_color_profile_slot( 23, 5, 46, 46, 46 ); //Tie / Eyes
-set_color_profile_slot( 23, 6, 204, 181, 31 ); //HeadBand
+set_color_profile_slot( 23, 3, 242, 202, 0 ); //Gloves
+set_color_profile_slot( 23, 4, 145, 86, 34 ); //Skin
+set_color_profile_slot( 23, 5, 242, 202, 0 ); //Tie / Eyes
+set_color_profile_slot( 23, 6, 242, 202, 0 ); //HeadBand
 
 // Vaporwave
 set_color_profile_slot( 24, 0, 139, 236, 240 ); //Lab Coat
 set_color_profile_slot( 24, 1, 255, 66, 186 ); //Pants
 set_color_profile_slot( 24, 2, 170, 65, 201 ); //Hair / Shoes
 set_color_profile_slot( 24, 3, 255, 161, 221 ); //Gloves
-set_color_profile_slot( 24, 4, 233, 183, 152 ); //Skin
+set_color_profile_slot( 24, 4, 233, 168, 152 ); //Skin
 set_color_profile_slot( 24, 5, 191, 73, 227 ); //Tie / Eyes
 set_color_profile_slot( 24, 6, 255, 66, 186 ); //HeadBand
 
@@ -253,25 +253,25 @@ set_color_profile_slot( 25, 0, 156, 204, 67 ); //Lab Coat
 set_color_profile_slot( 25, 1, 61, 122, 0 ); //Pants
 set_color_profile_slot( 25, 2, 89, 158, 0 ); //Hair / Shoes
 set_color_profile_slot( 25, 3, 254, 205, 28 ); //Gloves
-set_color_profile_slot( 25, 4, 233, 183, 152 ); //Skin
+set_color_profile_slot( 25, 4, 233, 210, 152 ); //Skin
 set_color_profile_slot( 25, 5, 147, 222, 222 ); //Tie / Eyes
 set_color_profile_slot( 25, 6, 240, 217, 173 ); //HeadBand
 
 // Wega
-set_color_profile_slot( 26, 0, 159, 5, 152 ); //Lab Coat
-set_color_profile_slot( 26, 1, 78, 1, 68 ); //Pants
+set_color_profile_slot( 26, 0, 159, 37, 153 ); //Lab Coat
+set_color_profile_slot( 26, 1, 92, 1, 80 ); //Pants
 set_color_profile_slot( 26, 2, 87, 142, 179 ); //Hair / Shoes
-set_color_profile_slot( 26, 3, 219, 188, 120 ); //Gloves
-set_color_profile_slot( 26, 4, 188, 178, 252 ); //Skin
+set_color_profile_slot( 26, 3, 219, 185, 109 ); //Gloves
+set_color_profile_slot( 26, 4, 195, 186, 252 ); //Skin
 set_color_profile_slot( 26, 5, 243, 241, 82 ); //Tie / Eyes
-set_color_profile_slot( 26, 6, 34, 66, 216 ); //HeadBand
+set_color_profile_slot( 26, 6, 32, 62, 201 ); //HeadBand
 
 // Transcendent
 set_color_profile_slot( 27, 0, 245, 147, 165 ); //Lab Coat
 set_color_profile_slot( 27, 1, 240, 240, 240 ); //Pants
 set_color_profile_slot( 27, 2, 173, 14, 83 ); //Hair / Shoes
 set_color_profile_slot( 27, 3, 70, 188, 232 ); //Gloves
-set_color_profile_slot( 27, 4, 233, 183, 152 ); //Skin
+set_color_profile_slot( 27, 4, 233, 176, 152 ); //Skin
 set_color_profile_slot( 27, 5, 199, 199, 199 ); //Tie / Eyes
 set_color_profile_slot( 27, 6, 70, 188, 232 ); //HeadBand
 
@@ -306,7 +306,7 @@ set_color_profile_slot( 30, 6, 161, 168, 184 ); //HeadBand
 set_color_profile_slot( 31, 0, 129, 72, 139 ); //Lab Coat
 set_color_profile_slot( 31, 1, 156, 152, 45 ); //Pants
 set_color_profile_slot( 31, 2, 235, 231, 228 ); //Hair / Shoes
-set_color_profile_slot( 31, 3, 194, 183, 29 ); //Gloves
+set_color_profile_slot( 31, 3, 181, 171, 27 ); //Gloves
 set_color_profile_slot( 31, 4, 242, 218, 191 ); //Skin
 set_color_profile_slot( 31, 5, 207, 112, 52 ); //Tie / Eyes
 set_color_profile_slot( 31, 6, 117, 117, 117 ); //HeadBand

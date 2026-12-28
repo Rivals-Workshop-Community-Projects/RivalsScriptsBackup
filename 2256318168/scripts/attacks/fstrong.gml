@@ -39,9 +39,9 @@ set_window_value(AT_FSTRONG, 5, AG_WINDOW_HAS_WHIFFLAG, 1);
 
 set_num_hitboxes(AT_FSTRONG, 4);
 
-//Windbox to help connect
+//Windbox to help connect (deactivated)
 set_hitbox_value(AT_FSTRONG, 1, HG_HITBOX_TYPE, 1);
-set_hitbox_value(AT_FSTRONG, 1, HG_WINDOW, 2);
+set_hitbox_value(AT_FSTRONG, 1, HG_WINDOW, noone);  //2
 set_hitbox_value(AT_FSTRONG, 1, HG_LIFETIME, 2);
 set_hitbox_value(AT_FSTRONG, 1, HG_HITBOX_X, -8);
 set_hitbox_value(AT_FSTRONG, 1, HG_HITBOX_Y, -16);

@@ -45,7 +45,7 @@ hitstun_grav = .51;
 knockback_adj = 1.0;			//the multiplier to KB dealt to you. 1 = default, >1 = lighter, <1 = heavier
 
 
-prat_land_time = 14;
+prat_land_time = 15;
 wave_land_time = 7;
 wave_land_adj = 1.3; //the multiplier to your initial hsp when wavelanding. Usually greater than 1
 wave_friction = .12; //grounded deceleration when wavelanding
@@ -84,8 +84,8 @@ techroll_speed = 9;
 
 //airdodge animation frames
 air_dodge_startup_frames = 1;
-air_dodge_active_frames = 3;
-air_dodge_recovery_frames = 3;
+air_dodge_active_frames = 4;
+air_dodge_recovery_frames = 2;
 air_dodge_speed = 7.5;
 
 //roll animation frames
@@ -251,6 +251,15 @@ pocketed_sprite_x = 12;
 pocketed_sprite_y = -36;
 pocketed_icons_index = 0;
 pocketed_icons_small = false;
+
+//GFZ
+gfzsignspr = sprite_get("DMMGFZ");
+sprite_change_offset("DMMGFZ",18,41);
+
+//Pumbo
+sprite_change_offset("BagOfPills",4, 0);
+pot_compat_variable = sprite_get("BagOfPills");
+pot_compat_text = "Bag of Pills";
 
 hit_player_event = 2;
 

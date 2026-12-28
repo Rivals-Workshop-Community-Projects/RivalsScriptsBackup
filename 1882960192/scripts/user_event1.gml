@@ -60,12 +60,13 @@ switch (opp_url) {
             [FWL, 0, "That is Zetterburn. |He's the general of the |Fire Empire's army."],
             [FWL, 2, "The fire on his mane is |just a manifestation of his |fire powers. Don't worry."],
             [CIN, 0, "Oh..."],
-            [FWL, 0, "His father was the |emperor, until his untimely |assassination."],
-            [AZU, 1, "...Ouch. No wonder he looks |so...           |fire-headed."],
+            [FWL, 0, "His father was the emperor |of the Firelands, until his |untimely assassination."],
+            [AZU, 1, "...Ouch. No wonder he looks |so...           |hot-headed."],
             [FWL, 3, "His tale is a tragic one |indeed, but save the |sympathies for later."],
             [FWL, 0, "Zetter is a relentless |fighter, even more so when |he lights you on fire."],
+			[AZU, 3, "I figured."],
 			[FWL, 1, "When he strikes ignited |foes with strong blows,"],
-			[FWL, 1, "he can 'consume' the fire, |increasing the strength |of his strike."],
+			[FWL, 1, "he can 'absorb' the fire, |increasing the strength |of his attack."],
 			[BOT, 0, "consoom"],
             [AZU, 2, "So... don't catch fire.       |Noted."],
             [CIN, 1, "I just had a thought..."],
@@ -73,7 +74,7 @@ switch (opp_url) {
             [CIN, 5, "would he become bald?"],
             [FWL, 3, "..."],
             [AZU, 8, "..."],
-            [AZU, 9, "......."]
+            [AZU, 9, "......."]					//holding back laughter from imagining bald zetterburn
         ];
     break;
 	
@@ -84,20 +85,24 @@ switch (opp_url) {
             [AZU, 3, "That definitely isn't a dog |either."],
             [BOT, 0, "orcane"],
             [AZU, 0, "Nor a cane. |                   |     ...what's a cane?"],
-            [FWL, 0, "Uh, that's his name.    |Orcane."],
+            [TRI, 3, "Er, that's his name.    |Orcane."],
             [AZU, 1, "...I GUESS he looks |like an orca?"],
-            [FWL, 0, "Orcane's, uh, an odd |creature. He hangs out at |the Water Town."],
-			[FWL, 2, "He's popular with the locals. |Not so much with the Water |Trading Company, though."],
+            [TRI, 0, "Orcane's a weird fella. |He hangs out at |the Water Town."],
+			[TRI, 2, "The locals like him a ton. |The Water Trade Company, |not so much, though."],
+			[AZU, 0, "Water Trade Company?"],
+			[FWL, 0, "The local shipping |corporation of Aether. Quite |the money lovers, though."],
 			[FWL, 2, "The company underpays its |workers, so Orcane robs |them to give to the people."],
 			[AZU, 2, "Aw. |I'm already a big fan |of him now."],
-			[CIN, 2, "I liked him already. |He's cute!"],
+			[CIN, 2, "I liked him from the start. |He's cute!"],
             [FWL, 1, "He's quite the trickster in |combat, though."],
 			[FWL, 0, "Watch out for the puddles |he leaves behind. He can do |all kinds of things with it."],
             [AZU, 0, "Like...?"],
-            [FWL, 0, "He can enhance his attacks |when next to it, and teleport |toward it from a distance."],
-			[FWL, 0, "He can also 'detonate' it |remotely by turning it into |a bunch of bubbles."],
+            [FWL, 0, "When he stands on it, |he can use it to enhance his |stronger attacks."],
+			[FWL, 0, "He can also 'detonate' it as |a remote bubble trap, and |even teleport to it."],
             [BOT, 0, "    |    Buble"],
-            [AZU, 4, "...I guess that means|I should avoid going |near puddles."]
+            [AZU, 4, "...I guess that means|I should avoid going |near puddles."],
+			[TRI, 1, "Or unguarded sinks."],
+			[AZU, 8, "Are sinks ever |guarded?"]
         ];
     break;
 	
@@ -148,7 +153,7 @@ switch (opp_url) {
             [CIN, 1, "Burn... Hey, isn't that |lion from before also |named Somethingburn?"],
             [FWL, 2, "Indeed.    |As a matter of fact, |they are brothers."],
 			[TRI, 2, "Eh? |He doesn't look like a lion, |though."],
-			[FWL, 0, "Forsburn served to the |Firelands as a spy, until |their father was killed."],
+			[FWL, 0, "Forsburn served the |Firelands as a spy, until |their father was killed."],
             [FWL, 3, "Fors was framed for it, as |they found a dagger similar |to the one he wields."],
 			[CIN, 7, "That's horrible..."],
 			[FWL, 0, "Sadly, Zetter didn't listen, |and Fors ran away, finding |refuge in the Smoke Clan."],
@@ -193,19 +198,19 @@ switch (opp_url) {
 	
     case 8: // Absa
         codec_dialogue = [
-            [AZU, 1, "It's looking like it wants |to rain..."],
-            [CIN, 0, "There's no rain, though. |Just thunder. And a very |tough-looking goat lady."],
+            [AZU, 1, "It looks like it wants |to rain..."],
+            [CIN, 0, "...But there's no rain. |Just thunder. And a very |tuff-looking goat lady."],
             [FWL, 0, "That's Absa. She's an |engineer for the Air Elders |in the Archai Mountains."],
             [FWL, 1, "She studied the power of |lightning to create a storm |barricade to hide her home."],
             [FWL, 2, "And of course, she can also |use said lightning powers |for combat."],
             [AZU, 8, "...Ah. So this isn't just an |average storm... |it's a death threat."],
-            [CIN, 4, "Yoiks. Good thing you |have the Umbrella Mode, |huh?"],
-            [AZU, 3, "I'm not sure how useful an |umbrella in a thunderstorm |with no rain is..."],
-			[CIN, 1, "... |I mean... you can hit |the goat lady with it."],
-			[AZU, 6, "...True that."],
+            [CIN, 4, "Yoiks. Good thing you |have the Umbrella Mode..."],
+            [AZU, 3, "I'm not sure how useful an |umbrella in a thunderstorm |with no rain is."],
+			[TRI, 3, "You could hit the |goat girl with it."],
+			[AZU, 6, "...Well, yeah."],
 			[FWL, 0, "Anyway, watch out for the |clouds she leaves hanging |around the place."],
             [FWL, 0, "She can detonate them |remotely with lightning |bursts."],
-            [FWL, 1, "Try also to avoid her aerial |kicks. Her hooves won't only |shock you but launch you far."],
+            [FWL, 1, "And avoid her aerial kicks. |Her hooves won't only shock |you but launch you far."],
 			[AZU, 8, "I guess it shouldn't be |'shocking' that a goat |would have deadly kicks..."]
         ];
     break;
@@ -214,14 +219,14 @@ switch (opp_url) {
         codec_dialogue = [
             [CIN, 4, "Fluffy..."],
             [AZU, 6, "No, Cinna, we are not |going to pet the giant |armored polar bear."],
-            [CIN, 7, "Phooey... |You're so boring."],
+            [CIN, 7, "Phooey... |You're so boring, Azu."],
             [AZU, 1, "What's the lore on |this guy?"],
             [FWL, 0, "That's Etalus. The last |member of the Harbor Guard |from the Ice Barrens."],
 			[FWL, 2, "He fought off a dark force |called the Black Ice to |protect his homeland."],
             [AZU, 2, "This guy must hate iced |soda."],
 			[FWL, 0, "Be wary of the ground. He |can use his breath and icicles |to cover the ground in ice."],
             [FWL, 1, "He can also armor himself |with the ice. He can tank |hits like it's nothing with it."],
-            [BOT, 0, "he can also slide |     and go         |zooo   ooooooom"],
+            [BOT, 0, "and he can slide |     and go         |zooo   ooooooom"],
             [CIN, 0, "Zoo-Oom?"],
             [BOT, 3, "the letters are blocking |my antenna |grrr    rrrr"],
             [AZU, 3, "What."],
@@ -231,23 +236,29 @@ switch (opp_url) {
     case 10: // Ori & Sein
         codec_dialogue = [
 			[CIN, 3, "Aww, look at the little |white cat! |It's so cute!"],
-			[AZU, 1, "Looks more like a rat |or something."],
+			[AZU, 1, "Looks more like a rat."],
 			[CIN, 4, "No way, that face is |definitely a cat's...!"],
-			[AZU, 8, "We are NOT having this |debate right now."],	
-			[CIN, 1, "What's that thing floating |around it? A fairy?"],
-			[AZU, 0, "Looks like a ball of |light to me."],
-			[FWL, 0, "That's Ori. He's a Forest |Spirit. And the floating 'ball |of light' is Sein."],
-            [FWL, 1, "They're from a forest named |Nibel. It's been dying, so |they're working to save it."],
+			[CIN, 1, "Wait, what's that thing |floating around it?"],
+			[AZU, 0, "A non-descript flying ball |of light?"],
+			[CIN, 4, "No way, it has got to |be a fairy!"],
+			[AZU, 8, "...We are NOT having this |debate right now."],	
+			[TRI, 1, "That's Ori! He's a Forest |Spirit. And the 'ball of light'|is Sein!"],
+            [TRI, 0, "They're from Nibel, a magic |forest. It's been dying, so |they're working to save it."],
 			[CIN, 3, "So they're heroes... |And best friends!"],
-			[AZU, 1, "What's their deal in a fight?"],
-			[FWL, 0, "Ori's light and super mobile, |and Sein attacks with light |bursts while Ori moves."],
-            [FWL, 2, "Ori can also Bash off your |projectiles to launch |themself right at you."],
+			[AZU, 1, "What's their deal in |a fight?"],
+			[TRI, 0, "Ori is super light and really|fast. Before you know it, |they'll be zooming at you!"],
+			[TRI, 0, "Sein can shoot light at you |while Ori beats you up, and |power their attacks."],
+			[AZU, 6, "They'll just gang up on me |then? Talk about a cheap |shot."],
+            [TRI, 0, "Ori can also use a trick |called 'Bash'."],
+			[AZU, 1, "Bash?"],
+			[TRI, 3, "It lets 'em grab stuff you |threw at them to send |it right back at you."],
+			[TRI, 0, "But Ori can also use |it to launch THEMSELF |at you."],
 			[CIN, 1, "So whatever you throw out |can become, like, a |springboard for them?"],
 			[AZU, 6, "It's like the saying goes..."],
 			[AZU, 2, "One man's projectile      |is another's trampoline."],
-			[CIN, 4, "Wow... |Who said that?"],
+			[TRI, 3, "...Whoa.     |That's kinda deep."],
+			[CIN, 4, "Who said that?"],
 			[AZU, 0, "Me.                  |I just made it up."],
-			[FWL, 3, "...That's deep."]
 			];
     break;
 	
@@ -278,7 +289,7 @@ switch (opp_url) {
 			[CIN, 4, "Woah. |Time travel? That's wild."],
             [TRI, 1, "So cool... |You should make a sword |like hers, one day, Bro!"],
 			[FWL, 3, "...I'd rather not use my |skills to become a |high tech blacksmith."],
-			[TRI, 4, "Booooring."],
+			[TRI, 4, "Boooring..."],
 			[FWL, 0, "Anyway, watch out for |Clairen's sword. Its tip can |stun anyone it strikes."],
 			[FWL, 0, "Because of that, she relies |on spacing her strikes to |hit you from a distance."],
 			[FWL, 1, "She can also call a force |field that eats projectiles |inside, and reflects outside."],
@@ -404,8 +415,10 @@ switch (opp_url) {
 			[TRI, 0, "...And then he uses Air to |maintain the spirits!"],
 			[FWL, 2, "Seems to be it. The spirits |can power-up his attacks |when he's next to them."],
 			[FWL, 0, "He can also seemingly |combine Water with Earth |to control mud."],
+			[CIN, 7, "..."],
+			[AZU, 8, "......"],
             [FWL, 3, "His towel is a weapon too. |He can grab you with it, |and--"],
-            [AZU, 7, "A-Actually! I don't want to |know anything else. I'll...       |just try to stay dry."],
+            [AZU, 7, "A-Actually! I don't want to |know anything else! I'll...       |just try to stay dry."],
             [CIN, 8, "Don't let his spirits |drag you to stinky hell!         |*shudder*"]
         ];
     break;
@@ -418,6 +431,7 @@ switch (opp_url) {
             [CIN, 4, "........                 |We NEED to go to|a Pomme concert."],
             [AZU, 8, "That's not a question, Cinna."],
             [TRI, 2, "Ooh, count me in! I heard |she has a divine voice! |And she's so pretty!"],
+			[CIN, 2, "You get it, Tripp! |Well, Azu?"],
 			[FWL, 3, "Not so fast, you two. |Pomme's from the same |ruined future as Clairen."],
             [FWL, 0, "You'll likely be dealing with |a secret police force before |you step into a concert."],
             [CIN, 6, "Not a problem! |We can defend ourselves!"],
@@ -498,8 +512,9 @@ switch (opp_url) {
 			[CIN, 4, "Well, if we'll do this, don't |expect me to go easy just |'cause you're my big bro."],
 			[AZU, 2, "Wouldn't dream of it. You do|have your own style with|the Multi-Rod, after all."],
 			[AZU, 1, "...Still impressive that |Fowle managed to make an|exact copy of the original."],
-			[CIN, 3, "Yeah... He's a real smart |dude, isn't he?"],
-			[FWL, 3, "Oh, I wouldn't say I'm |THAT smart... |I'm just thorough."],
+			[TRI, 1, "That's my bro for you."],
+			[CIN, 3, "Yeah... He's a real smart |guy, isn't he?"],
+			[FWL, 3, "Oh, I wouldn't say I'm |THAT smart... |I'm just, uh, thorough."],
 			[CIN, 2, "...But nevermind that, 'cause|you're about to find out|who's the cooler sibling."],			
 			[AZU, 9, "...Pfft."],
 			[CIN, 4, "I HEARD THAT."],
@@ -523,12 +538,13 @@ switch (opp_url) {
 			[TRI, 2, "Hold EVERYTHING. |Who the HECK is this guy?!"],
 			[TRI, 2, "Yellow backward cap, |wings... It's like I'm |looking at a weird mirror!"],
 			[TRI, 5, "And you said his name is |Troops? Even the NAME is |weirdly similar!!"],
-			[FWL, 4, "...I am so confused."],
+			[CIN, 1, "...Oh wow, you're right. |He's, like, a cute turtle |version of Tripp."],
+			[FWL, 4, "...I can't even lie, |I am so confused."],
 			[TRO, 2, "Huh? Who ARE all these |people? And why does that |guy kinda look like me?"],
 			[AZU, 6, "My sister, friends, and |robot friend who happens |to like to look like me."],
 			[AZU, 5, "But let's leave the intros |for later. Show me what |you've got, Troops."],
 			[TRO, 4, "Ah... Right, right. |This is a fight after all. |Alright, here I come, Bluey!"],
-			[TRI, 4, "...I still want an |explanation of some sort."]
+			[TRI, 4, "...I still want an |explanation of some sort."],
 		];
 	break;
 	
@@ -562,14 +578,14 @@ switch (opp_url) {
             [AZU, 1, "What street?|We're in an elevated arena."],
             [CIN, 1, "Hmm..."],
             [CIN, 5, "Then maybe he's just|grumpy and hasn't had his|morning coffee."],
-	        [AZU, 3, "I think there's better |places to look for coffee|than a battle arena..."],
-			[BOT, 3, "you darn kids|get off my property"]
+	        [AZU, 3, "I think there's better |places to look for coffee |than a battle arena..."],
+			[BOT, 3, "you darn kids |get off my property"]
         ];
     break;
 
     case "2310580951": // 64 Mario
         codec_dialogue = [
-            [AZU, 1, "Huh. |that's Mario, isn't it?|He looks kinda off."],
+            [AZU, 1, "Huh. |That's Mario, isn't it? |He looks kinda off."],
             [CIN, 1, "Yeah, he looks all... blocky."],
 			[TRI, 3, "And his eyes and mustache |look like stickers."],
             [BOT, 0, "that is indeed a mario. |specifically of the |sixty-four kind"],
@@ -674,8 +690,9 @@ switch (opp_url) {
 			[FWL, 2, "More specifically, she's |the lady in the gas station |in 'Oil Panic'."],
 			[TRI, 1, "Oh, let's call her |Ms. Game & Watch!"],
 			[CIN, 0, "Shouldn't it be Mrs.?"],
-			[AZU, 0, "We don't know if |she's married."],
-			[TRI, 2, "She's got a lot of tools. |Look, she has a |hammer like you guys!"],
+			[TRI, 4, "I dunno if she's married."],
+			[CIN, 1, "Oh... Fair."],
+			[TRI, 0, "She's got a lot of tools. |Look, she has a |hammer like you guys!"],
 			[AZU, 1, "And a hockey stick. And |a giant crab. ...Where is she |keeping all that?"],
 			[CIN, 1, "Maybe she has her own |Multi-Rod?"],
 			[AZU, 3, "...Definitely not."],
@@ -697,10 +714,12 @@ switch (opp_url) {
 				[CIN, 3, "Don't forget the Dumbbell |Mode! And the weird spiky |balls. Or Hand Mode--"],
 				[CIN, 7, "Oh, wait, we still|use that one."],
 				[AZU, 6, "...That's the beauty of the|Multi-Rod."],
-				[CIN, 1, "Mm. Y'think the Multi-Rod's|creator has any idea of|what it's been used for?"],
-				[AZU, 1, "If they do..."],
-				[AZU, 8, "...I hope they don't ask if|it's been used with a|Plunger Mode."],
-				[FWL, 4, "Azu. Azu. |My man. Please don't tell |me you've..."],
+				[TRI, 3, "Y'guys think the Multi-Rod's|creator has any idea of|what it's been used for?"],
+				[CIN, 0, "Um... |If they do,"],
+				[CIN, 7, "I hope they don't ask if|it's been used with a|Plunger Mode."],
+				[AZU, 8, "Uh, yeah."],
+				[FWL, 4, "Whoa, whoa, whoa. |Azu. Cin. Guys. Please don't |tell me you've..."],
+				[CIN, 8, "W-wait, no! |Y-you got it all wrong!!! |Azu, help me here!!!"],
 				[AZU, 7, "...!!! |(Dangit, he was |LISTENING?!)"]
 			];
     break;

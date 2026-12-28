@@ -82,7 +82,7 @@ set_hitbox_value(AT_DSPECIAL, 2, HG_HEIGHT, 64);				//_UPDATED
 set_hitbox_value(AT_DSPECIAL, 2, HG_PRIORITY, 1);
 set_hitbox_value(AT_DSPECIAL, 2, HG_DAMAGE, 1);
 set_hitbox_value(AT_DSPECIAL, 2, HG_ANGLE, 90);
-set_hitbox_value(AT_DSPECIAL, 2, HG_BASE_KNOCKBACK, 6.25);
+set_hitbox_value(AT_DSPECIAL, 2, HG_BASE_KNOCKBACK, 6.3);
 set_hitbox_value(AT_DSPECIAL, 2, HG_BASE_HITPAUSE, 1);
 set_hitbox_value(AT_DSPECIAL, 2, HG_HIT_SFX, asset_get("sfx_blow_weak2"));
 set_hitbox_value(AT_DSPECIAL, 2, HG_HITBOX_GROUP, 1);
@@ -128,7 +128,7 @@ set_hitbox_value(AT_DSPECIAL, 4, HG_HEIGHT, 64);				//_UPDATED
 set_hitbox_value(AT_DSPECIAL, 4, HG_PRIORITY, 1);
 set_hitbox_value(AT_DSPECIAL, 4, HG_DAMAGE, 2);
 set_hitbox_value(AT_DSPECIAL, 4, HG_ANGLE, 90);
-set_hitbox_value(AT_DSPECIAL, 4, HG_BASE_KNOCKBACK, 6.25);
+set_hitbox_value(AT_DSPECIAL, 4, HG_BASE_KNOCKBACK, 6.3);
 set_hitbox_value(AT_DSPECIAL, 4, HG_BASE_HITPAUSE, 1);
 set_hitbox_value(AT_DSPECIAL, 4, HG_HIT_SFX, asset_get("sfx_blow_weak2"));
 set_hitbox_value(AT_DSPECIAL, 4, HG_HITBOX_GROUP, 1);
